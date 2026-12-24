@@ -6,6 +6,9 @@ on:
     paths:
       - 'automation/blog-inbox/*.json'
 
+permissions:
+  contents: read
+
 jobs:
   import-draft:
     runs-on: ubuntu-latest
@@ -13,36 +16,35 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Find changed article files
-        id: changed
-        shell: bash
+      - name: Import new articles independently
         env:
           BEFORE: ${{ github.event.before }}
           AFTER: ${{ github.sha }}
-        run: |
-          set -euo pipefail
-          if [[ "$BEFORE" =~ ^0+$ ]]; then
-            files=$(git ls-tree -r --name-only "$AFTER" -- 'automation/blog-inbox/*.json' | tr '\n' ' ')
-          else
-            files=$(git diff --name-only "$BEFORE" "$AFTER" -- 'automation/blog-inbox/*.json' | tr '\n' ' ')
-          fi
-          echo "files=$files" >> "$GITHUB_OUTPUT"
-      - name: Import articles
-        if: steps.changed.outputs.files != ''
-        env:
           IMPORT_URL: ${{ secrets.YAMATOSUB_BLOG_IMPORT_URL }}
           IMPORT_TOKEN: ${{ secrets.YAMATOSUB_BLOG_IMPORT_TOKEN }}
-          FILES: ${{ steps.changed.outputs.files }}
-        shell: bash
         run: |
-          set -euo pipefail
-          test -n "$IMPORT_URL"
-          test -n "$IMPORT_TOKEN"
-          for file in $FILES; do
-            echo "Importing $file"
-            curl --fail-with-body --silent --show-error \
-              -X POST "$IMPORT_URL" \
-              -H "Authorization: Bearer $IMPORT_TOKEN" \
-              -H "Content-Type: application/json" \
-              --data-binary "@$file"
-          done
+          node --input-type=module <<'NODE'
+          import {execFileSync} from 'node:child_process';
+          import {appendFileSync} from 'node:fs';
+          import {validateArticle,parseJson,DAILY_LIMIT,readAt} from './scripts/blog-validation.mjs';
+          const {BEFORE,AFTER,IMPORT_URL,IMPORT_TOKEN,GITHUB_STEP_SUMMARY}=process.env;
+          if(!IMPORT_TOKEN||new URL(IMPORT_URL).protocol!=='https:'||!BEFORE||/^0+$/.test(BEFORE))throw Error('Check import configuration or initial push');
+          const paths=execFileSync('git',['diff','--no-renames','--diff-filter=A','--name-only','-z',BEFORE,AFTER,'--','automation/blog-inbox'],{encoding:'utf8'}).split('\0').filter(Boolean);
+          if(paths.length>DAILY_LIMIT)throw Error('Batch exceeds limit');
+          for(const path of paths){
+            let status='failed';
+            try{
+              if(!/^automation\/blog-inbox\/[a-z0-9-]+\.json$/.test(path))throw Error();
+              const a=parseJson(readAt('.',AFTER,path));
+              validateArticle(a,{minimum:300});
+              const res=await fetch(IMPORT_URL,{method:'POST',redirect:'error',signal:AbortSignal.timeout(60000),
+                headers:{Authorization:'Bearer '+IMPORT_TOKEN,'Content-Type':'application/json'},body:JSON.stringify(a)});
+              const data=await res.json();
+              if(!res.ok||!data.ok||data.slug!==a.slug||!data.id||!['draft','published'].includes(data.status)||
+                (a.translations&&data.locales?.join(',')!=='zh-CN,zh-TW,ja,en'))throw Error();
+              status=data.status;
+            }catch{process.exitCode=1;}
+            const line=path.replace(/[^a-z0-9./-]/gi,'_')+' : '+status;
+            console.log(line);appendFileSync(GITHUB_STEP_SUMMARY,'- '+line+'\n');
+          }
+          NODE
