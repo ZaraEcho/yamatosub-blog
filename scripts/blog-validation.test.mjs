@@ -37,11 +37,16 @@ test('importer restoration does not permit arbitrary workflows or deleting exist
   for(const c of [{status:'A',path:'.github/workflows/other.yml'},{status:'D',path:'.github/workflows/yamatosub-blog-import.yml'},{status:'M',path:'.github/workflows/yamatosub-blog-import.yml'}])assert.throws(()=>validateChanges([c]));
 });
 test('case-insensitive title and exact slug duplicate detection',()=>{assert.throws(()=>validateDuplicates(article(),[{title:article().title,slug:'other'}]));assert.throws(()=>validateDuplicates({...article(),title:'HELLO'},[{title:'hello',slug:'other'}]));assert.throws(()=>validateDuplicates(article(),[{title:'other',slug:article().slug}]));});
-test('file slug, calendar day, same-day production validated',()=>{assert.equal(validateDatePath(changes()[0].path,article(),[]),'2026-09-30');assert.throws(()=>validateDatePath(changes()[0].path,article(),['automation/blog-inbox/2026-09-30-other.json']));assert.throws(()=>validateDatePath('automation/blog-inbox/2026-02-30-subtitle-example.json',article(),[]));});
+test('file slug, calendar day, same-day production validated',()=>{assert.equal(validateDatePath(changes()[0].path,article(),[]),'2026-09-30');assert.throws(()=>validateDatePath(changes()[0].path,article(),Array(4).fill('automation/blog-inbox/2026-09-30-other.json')));assert.throws(()=>validateDatePath('automation/blog-inbox/2026-02-30-subtitle-example.json',article(),[]));});
 test('only one paired topic transition; unknown historical fields retained',()=>validateTopicsDiff(before(),after(),{date:'2026-09-30',slug:'subtitle-example'}));
 test('history rewrite and wrong usedAt/slug rejected',()=>{const a=after();a[1].extra='changed';assert.throws(()=>validateTopicsDiff(before(),a,{date:'2026-09-30',slug:'subtitle-example'}));assert.throws(()=>validateTopicsDiff(before(),after(),{date:'2026-10-01',slug:'subtitle-example'}));assert.throws(()=>validateTopicsDiff(before(),after(),{date:'2026-09-30',slug:'other'}));});
 test('no transition, reordering, removed topic rejected',()=>{assert.throws(()=>validateTopicsDiff(before(),before(),{}));assert.throws(()=>validateTopicsDiff(before(),after().reverse(),{}));assert.throws(()=>validateTopicsDiff(before(),after().slice(0,1),{}));});
-function fixture(fn,{history={articles:[]},historicalUsedAt}={}){const root=mkdtempSync(join(tmpdir(),'blog-validator-'));const git=(...a)=>execFileSync('git',['-C',root,...a],{encoding:'utf8'}).trim();try{git('init','-q');git('config','user.email','test@example.com');git('config','user.name','Test');mkdirSync(join(root,'automation/blog-inbox'),{recursive:true});const old=before(),now=after();if(historicalUsedAt){old[1].usedAt=historicalUsedAt;now[1].usedAt=historicalUsedAt;}writeFileSync(join(root,'automation/article-history.json'),JSON.stringify(history));writeFileSync(join(root,'automation/seo-topics.json'),JSON.stringify(old));git('add','.');git('commit','-qm','base');const base=git('rev-parse','HEAD');writeFileSync(join(root,changes()[0].path),JSON.stringify(article()));writeFileSync(join(root,'automation/seo-topics.json'),JSON.stringify(now));git('add','.');git('commit','-qm','article');const head=git('rev-parse','HEAD');const metadata={complete:true,head,articles:[],createdAt:'2026-09-30T08:00:00Z'};fn({root,base,head,metadata});}finally{rmSync(root,{recursive:true,force:true});}}
+function fixture(fn,{history={articles:[]},historicalUsedAt,count=1}={}){const root=mkdtempSync(join(tmpdir(),'blog-validator-'));const git=(...a)=>execFileSync('git',['-C',root,...a],{encoding:'utf8'}).trim();try{git('init','-q');git('config','user.email','test@example.com');git('config','user.name','Test');mkdirSync(join(root,'automation/blog-inbox'),{recursive:true});const old=before(),now=after();for(let i=1;i<count;i++){
+ const topic={...old[0],topic:'test'+i};
+ old.push(topic);now.push({...now[0],topic:topic.topic,articleSlug:'subtitle-example-'+i});
+}if(historicalUsedAt){old[1].usedAt=historicalUsedAt;now[1].usedAt=historicalUsedAt;}writeFileSync(join(root,'automation/article-history.json'),JSON.stringify(history));writeFileSync(join(root,'automation/seo-topics.json'),JSON.stringify(old));git('add','.');git('commit','-qm','base');const base=git('rev-parse','HEAD');writeFileSync(join(root,changes()[0].path),JSON.stringify(article()));
+for(let i=1;i<count;i++)writeFileSync(join(root,changes()[0].path.replace('.json','-'+i+'.json')),JSON.stringify({...article(),slug:'subtitle-example-'+i,title:'article '+i}));
+writeFileSync(join(root,'automation/seo-topics.json'),JSON.stringify(now));git('add','.');git('commit','-qm','article');const head=git('rev-parse','HEAD');const metadata={complete:true,head,articles:[],createdAt:'2026-09-30T08:00:00Z'};fn({root,base,head,metadata});}finally{rmSync(root,{recursive:true,force:true});}}
 test('integration: trusted git blobs validate a complete article PR',()=>fixture(o=>assert.equal(validateRepository({...o,runtimeConfirmed:true}).articleAutoMergeEligible,true)));
 test('integration: default length does not claim online setting verified',()=>fixture(o=>assert.throws(()=>validateRepository(o),/ONLINE MINIMUM UNCONFIRMED/)));
 test('integration: open PR collision blocked and stale inventory blocked',()=>fixture(o=>{assert.throws(()=>validateRepository({...o,runtimeConfirmed:true,metadata:{...o.metadata,articles:[{path:changes()[0].path,article:article()}]}}));assert.throws(()=>validateRepository({...o,runtimeConfirmed:true,metadata:{...o.metadata,head:'0'.repeat(40)}}));}));
@@ -60,8 +65,8 @@ test('historical index requires valid entries and unique titles/slugs',()=>{
 test('integration: historical title and slug collisions blocked without old article bodies',()=>{
   for(const entry of [historical({title:article().title}),historical({slug:article().slug})])fixture(o=>assert.throws(()=>validateRepository({...o,runtimeConfirmed:true}),/duplicate article/),{history:{articles:[entry]}});
 });
-test('integration: historical same-day article blocks a second draft',()=>fixture(o=>assert.throws(()=>validateRepository({...o,runtimeConfirmed:true}),/same-day article/),{history:{articles:[historical({date:'2026-09-30'})]}}));
-test('integration: existing usedAt blocks same-day production even without an indexed article',()=>fixture(o=>assert.throws(()=>validateRepository({...o,runtimeConfirmed:true}),/same-day article/),{historicalUsedAt:'2026-09-30'}));
+test('integration: one historical article leaves capacity',()=>fixture(o=>assert.equal(validateRepository({...o,runtimeConfirmed:true}).articles.length,1),{history:{articles:[historical({date:'2026-09-30'})]}}));
+test('integration: one used topic leaves capacity',()=>fixture(o=>assert.equal(validateRepository({...o,runtimeConfirmed:true}).articles.length,1),{historicalUsedAt:'2026-09-30'}));
 test('integration: missing trusted history fails closed',()=>fixture(o=>{
   const git=(...args)=>execFileSync('git',['-C',o.root,...args],{encoding:'utf8'}).trim();
   git('checkout','-q',o.base);git('rm','-q','automation/article-history.json');git('commit','-qm','missing index');const base=git('rev-parse','HEAD');
@@ -69,3 +74,16 @@ test('integration: missing trusted history fails closed',()=>fixture(o=>{
   assert.throws(()=>validateRepository({...o,base,head,metadata:{...o.metadata,head},runtimeConfirmed:true}),/regular non-executable blob/);
 }));
 test('daily article PR cannot modify historical index',()=>assert.throws(()=>validateChanges([...changes(),{status:'M',path:'automation/article-history.json'}]),/article PR scope/));
+
+test('four articles with matching topics; fifth refused',()=>{
+ fixture(o=>assert.equal(validateRepository({...o,runtimeConfirmed:true}).articles.length,4),{count:4});
+ fixture(o=>assert.throws(()=>validateRepository({...o,runtimeConfirmed:true})),{count:5});
+ fixture(o=>assert.throws(()=>validateRepository({...o,runtimeConfirmed:true}),/same-day/),{count:4,historicalUsedAt:'2026-09-30'});
+});
+test('complete translations only; validate every body',()=>{
+ const {title,excerpt,content,seoTitle,seoDescription}=article();
+ const t={title,excerpt,content,seoTitle,seoDescription};
+ const a={...article(),translations:{'zh-TW':t,ja:t,en:t}};
+ validateArticle(a);a.translations.en={...t,content:'<script>bad</script>'};
+ assert.throws(()=>validateArticle(a));delete a.translations.en;assert.throws(()=>validateArticle(a));
+});

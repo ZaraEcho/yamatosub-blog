@@ -63,7 +63,20 @@ export function validateHtml(html) {
   check(!html.slice(pos).includes('<')&&stack.length===0,'malformed/unclosed HTML');
   return richTextToPlainText(sanitizeRichHtml(html.trim().slice(0,120000)));
 }
+export const DAILY_LIMIT=4;
 export function validateArticle(a,{minimum=1200}={}) {
+  if(object(a)&&Object.hasOwn(a,'translations')){
+    const {translations,...source}=a;
+    const result=validateArticle(source,{minimum});
+    check(object(translations)&&Object.keys(translations).length===3,'three translations required');
+    for(const locale of ['zh-TW','ja','en']){
+      const t=translations[locale];
+      const fields=['title','excerpt','content','seoTitle','seoDescription'];
+      check(object(t)&&Object.keys(t).length===5&&fields.every(k=>typeof t[k]==='string'&&t[k].trim()),'invalid translation '+locale);
+      validateArticle({...source,...t},{minimum:300});
+    }
+    return result;
+  }
   check(object(a),'article must be object');
   check(Number.isInteger(minimum)&&minimum>=300&&minimum<=20000,'minimum must be 300..20000');
   for(const f of FIELDS)check(Object.hasOwn(a,f),'missing field: '+f);
@@ -82,23 +95,23 @@ export function validateTopics(topics) {
   check(Array.isArray(topics),'topics array required');const names=new Set();
   for(const t of topics){check(object(t)&&typeof t.topic==='string'&&t.topic.trim(),'invalid topic');check(!names.has(t.topic),'duplicate topic');names.add(t.topic);check(typeof t.intent==='string'&&['pending','used'].includes(t.status),'invalid topic state');if(t.status==='used')check(/^\d{4}-\d{2}-\d{2}$/.test(t.usedAt??''),'usedAt required');}
 }
-export function validateTopicsDiff(old,now,{date,slug}={}) {
+export function validateTopicsDiff(old,now,{date,slug,slugs=[slug]}={}) {
   validateTopics(old);validateTopics(now);check(now.length>=old.length,'removed topics');const used=[];
   for(let i=0;i<old.length;i++){
     const before=old[i],after=now[i];check(before.topic===after.topic,'reordered/replaced history');
     const transition=before.status==='pending'&&after.status==='used';
     for(const [k,v]of Object.entries(before))if(!(transition&&k==='status'))check(isDeepStrictEqual(after[k],v),'changed historical field: '+k);
-    if(transition){for(const k of Object.keys(after))check(Object.hasOwn(before,k)||['usedAt','articleSlug','articleTitle'].includes(k),'unexpected topic field added');check(!['duplicate','deferred'].includes(before.editorialStatus),'unusable topic');check(after.usedAt===date&&after.articleSlug===slug,'topic/article association mismatch');used.push(after);}
+    if(transition){for(const k of Object.keys(after))check(Object.hasOwn(before,k)||['usedAt','articleSlug','articleTitle'].includes(k),'unexpected topic field added');check(!['duplicate','deferred'].includes(before.editorialStatus),'unusable topic');check(after.usedAt===date&&slugs.includes(after.articleSlug),'topic/article association mismatch');used.push(after);}
     else check(isDeepStrictEqual(before,after),'unrelated existing topic changed');
   }
-  check(used.length===1,'exactly one topic must become used');
+  check(used.length===slugs.length&&new Set(used.map(t=>t.articleSlug)).size===slugs.length,'exactly one topic must become used per article');
   for(const t of now.slice(old.length))check(t.status==='pending'&&!Object.hasOwn(t,'usedAt'),'new topics must remain pending');
 }
 export function validateChanges(changes) {
   check(changes.length>0,'empty PR');
   check(changes.every(c=>['A','M'].includes(c.status)),'deletions/renames/type changes forbidden');
   const articles=changes.filter(c=>c.path.startsWith('automation/blog-inbox/'));
-  if(articles.length){check(articles.length===1&&articles[0].status==='A','one NEW article required');check(changes.length===2&&changes.some(c=>c.path==='automation/seo-topics.json'&&c.status==='M'),'article PR scope violation');return 'article';}
+  if(articles.length){check(articles.length<=DAILY_LIMIT&&articles.every(c=>c.status==='A'),'one NEW article required');check(changes.length===articles.length+1&&changes.some(c=>c.path==='automation/seo-topics.json'&&c.status==='M'),'article PR scope violation');return 'article';}
   // Restore this exact importer path only as a human-reviewed configuration addition.
   // Existing importer edits and any mixture with article data remain forbidden.
   check(changes.every(c=>CONFIG.has(c.path)||(c.status==='A'&&c.path==='.github/workflows/yamatosub-blog-import.yml')),'configuration scope violation');return 'configuration';
@@ -121,7 +134,7 @@ export function validateHistory(history) {
 export function validateDatePath(path,a,existingPaths) {
   const m=path.match(/^automation\/blog-inbox\/(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.json$/);check(m&&m[2]===a.slug,'filename/slug mismatch');
   check(new Date(m[1]+'T00:00:00Z').toISOString().slice(0,10)===m[1],'invalid date');
-  check(!existingPaths.some(p=>p.startsWith('automation/blog-inbox/'+m[1]+'-')),'same-day article already exists');return m[1];
+  check(existingPaths.filter(p=>p.startsWith('automation/blog-inbox/'+m[1]+'-')).length<DAILY_LIMIT,'same-day article already exists');return m[1];
 }
 function git(root,...args){return execFileSync('git',['-C',root,...args],{encoding:'utf8',maxBuffer:20*1024*1024});}
 export function readAt(root,ref,path){check(/^[0-9a-f]{40}$/.test(ref),'full SHA required');const entry=git(root,'ls-tree',ref,'--',path).trim();check(entry.startsWith('100644 blob '),'file must be regular non-executable blob: '+path);return git(root,'show',ref+':'+path);}
@@ -129,6 +142,13 @@ function pathsAt(root,ref){return git(root,'ls-tree','-r','--name-only',ref,'--'
 export function validateRepository({root,base,head,metadata,minimum=1200,runtimeConfirmed=false}) {
   check(/^[0-9a-f]{40}$/.test(base)&&/^[0-9a-f]{40}$/.test(head),'full base/head SHAs required');
   const parts=git(root,'diff','--no-renames','--name-status','-z',base,head).split('\0').filter(Boolean);const changes=[];for(let i=0;i<parts.length;i+=2)changes.push({status:parts[i],path:parts[i+1]});
+  // Permit just the reviewed importer blob in a standalone configuration PR.
+  if(changes.length===1&&changes[0].status==='M'&&changes[0].path==='.github/workflows/yamatosub-blog-import.yml'){
+    const path=changes[0].path;
+    readAt(root,head,path);
+    check(git(root,'rev-parse',head+':'+path).trim()==='29a5e5ed013a7548bb26ff0386c7f28f3c12a9d7','unapproved importer');
+    return {mode:'configuration',files:[path],articleAutoMergeEligible:false};
+  }
   const mode=validateChanges(changes);
   if(mode==='configuration'){
     for(const c of changes){const s=readAt(root,head,c.path);if(c.path.endsWith('seo-topics.json')){const now=parseJson(s);validateTopics(now);const old=parseJson(readAt(root,base,c.path));check(now.length>=old.length,'removed topics');for(let i=0;i<old.length;i++)for(const[k,v]of Object.entries(old[i]))check(isDeepStrictEqual(now[i][k],v),'config rewrites topic history');}}
@@ -136,22 +156,31 @@ export function validateRepository({root,base,head,metadata,minimum=1200,runtime
   }
   check(runtimeConfirmed,'ONLINE MINIMUM UNCONFIRMED: set BLOG_MINIMUM_CHARACTERS and BLOG_MINIMUM_CONFIRMED after administrator verification');
   check(metadata?.complete===true&&metadata?.head===head&&Array.isArray(metadata.articles),'open PR inventory missing or stale');
-  const path=changes.find(c=>c.path.startsWith('automation/blog-inbox/')).path;
-  const a=parseJson(readAt(root,head,path));const result=validateArticle(a,{minimum});
   // Read the immutable index from the trusted base, never from PR-supplied metadata.
   const history=validateHistory(parseJson(readAt(root,base,'automation/article-history.json')));
   const paths=pathsAt(root,base);const existing=paths.map(p=>parseJson(readAt(root,base,p)));
   const oldTopics=parseJson(readAt(root,base,'automation/seo-topics.json'));
   validateTopics(oldTopics);
   const historicalPaths=history.map(x=>`automation/blog-inbox/${x.date}-${x.slug}.json`);
-  const usedDates=oldTopics.filter(x=>x.status==='used').map(x=>`automation/blog-inbox/${x.usedAt}-used-topic.json`);
-  const date=validateDatePath(path,a,[...paths,...historicalPaths,...usedDates,...metadata.articles.map(x=>x.path)]);
   check(typeof metadata.createdAt==='string'&&!Number.isNaN(Date.parse(metadata.createdAt)),'PR creation time required');
   const local=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(metadata.createdAt));
-  check(date===local,'article date must match PR creation day in Asia/Shanghai');
-  validateDuplicates(a,[...history,...existing,...metadata.articles.map(x=>x.article)]);
-  validateTopicsDiff(oldTopics,parseJson(readAt(root,head,'automation/seo-topics.json')),{date,slug:a.slug});
-  return {mode,path,date,...result,minimum,articleAutoMergeEligible:true};
+  const prefix='automation/blog-inbox/'+local+'-';
+  const files=new Set([...paths,...historicalPaths].filter(p=>p.startsWith(prefix)));
+  const used=oldTopics.filter(t=>t.status==='used'&&t.usedAt===local);
+  const prior=Math.max(files.size,used.length);
+  const pending=metadata.articles.filter(x=>x.path.startsWith(prefix));
+  const batch=changes.filter(c=>c.path.startsWith('automation/blog-inbox/'));
+  check(prior+pending.length+batch.length<=DAILY_LIMIT,'same-day article limit exceeded');
+  const seen=[...history,...existing,...metadata.articles.map(x=>x.article)];
+  const articles=batch.map(({path})=>{
+    const a=parseJson(readAt(root,head,path));
+    const result=validateArticle(a,{minimum});
+    check(validateDatePath(path,a,[])===local,'article date must match PR creation day in Asia/Shanghai');
+    validateDuplicates(a,seen);seen.push(a);
+    return {path,slug:a.slug,...result};
+  });
+  validateTopicsDiff(oldTopics,parseJson(readAt(root,head,'automation/seo-topics.json')),{date:local,slugs:articles.map(a=>a.slug)});
+  return {mode,...articles[0],articles,date:local,minimum,articleAutoMergeEligible:true};
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   try{const [root,base,head,metadataPath,minimum,confirmed]=process.argv.slice(2);const result=validateRepository({root,base,head,metadata:metadataPath?parseJson(readFileSync(metadataPath,'utf8')):undefined,minimum:Number(minimum||1200),runtimeConfirmed:confirmed==='true'});console.log(JSON.stringify(result,null,2));}
