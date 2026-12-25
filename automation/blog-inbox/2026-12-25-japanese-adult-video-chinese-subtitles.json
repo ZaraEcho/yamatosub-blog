@@ -1,0 +1,40 @@
+{
+  "title": "日本成人视频没有中文字幕，不下载视频也能翻译",
+  "excerpt": "看日本视频找不到中文字幕，可以试试大和字幕的谷歌浏览器插件，直接在网页上识别日语对白，边看边翻译。",
+  "content": "<p>经常看日本视频的人应该都遇到过这种情况，视频找到了，却没有中文字幕。尤其是一些日本成人视频，本身就没有字幕资源，网上搜半天也不一定能找到。有时候好不容易找到一份字幕，打开之后发现台词和画面根本对不上。</p><p>以前想解决这个问题还挺麻烦的，需要先把视频下载下来，再用语音识别软件生成字幕，最后把日语翻译成中文。如果只是想看懂一部视频，没必要折腾这么多东西。</p><p>现在有一种比较简单的方法，就是在浏览器里安装一个能够实时翻译视频声音的插件。</p><h2>打开视频就能翻译</h2><p>大和字幕（YamatoSub）最近上线了一个谷歌浏览器实时字幕插件。这个插件不需要视频本身带有字幕，它识别的是网页上正在播放的声音，所以即使原视频连日文字幕都没有，也可以尝试翻译。</p><p>安装插件之后，正常打开视频网页，选择日语和中文，启动翻译就可以了。字幕会直接显示在网页上，位置也可以自己拖动。如果你本身懂一点日语，还可以把日文和中文字幕同时显示出来，对照着看。</p><p>这个插件比较方便的一点是，它并不是专门为 YouTube 开发的。除了 YouTube、Bilibili，一些没有提供字幕功能的普通视频网站也可以尝试使用。</p><p>当然，实时翻译也不是万能的。遇到背景音乐比较大、说话声音比较小的视频，识别出来的字幕可能会有错误。有些带版权保护的网页视频，插件也可能无法读取声音。</p><h2>如果视频已经下载到电脑上了呢？</h2><p>这种情况下，可以直接使用大和字幕网站上的音视频转字幕工具，把视频上传后生成一份日语 SRT 字幕，然后再翻译成中文。</p><p>如果手里已经有日文字幕，那就更简单了，直接上传字幕文件进行翻译即可，原来的时间轴不需要重新调整。</p><p>不过，如果你平时主要是在网上看视频，安装一个实时字幕插件还是方便很多。毕竟大多数时候，我们只是想知道视频里的人在说什么，并不是真的需要制作一份完整的字幕文件。</p><p>大和字幕官网：<a href=\"https://www.yamatosub.com/\">https://www.yamatosub.com/</a></p>",
+  "seoTitle": "日本成人视频没有中文字幕｜网页日语视频实时翻译",
+  "seoDescription": "日本视频找不到中文字幕时，可以使用大和字幕谷歌浏览器插件识别日语对白并实时翻译，也可以为本地视频生成字幕。",
+  "slug": "japanese-adult-video-chinese-subtitles",
+  "category": "软件工具",
+  "tags": [
+    "大和字幕",
+    "实时字幕",
+    "网页视频翻译",
+    "日语字幕",
+    "双语字幕"
+  ],
+  "source": "codex-scheduled-task",
+  "translations": {
+    "zh-TW": {
+      "title": "日本成人影片沒有中文字幕？不用下載影片也能翻譯",
+      "excerpt": "看日本影片找不到中文字幕，可以試試大和字幕的 Google 瀏覽器擴充功能，直接辨識網頁上的日語對白，邊看邊翻譯。",
+      "content": "<p>常看日本影片的人大概都遇過這種情況：影片找到了，卻沒有中文字幕。尤其是一些日本成人影片，本來就沒有字幕資源，上網找了半天也不一定有結果。有時好不容易找到字幕，放進播放器才發現台詞和畫面根本對不上。</p><p>以前要解決這個問題還滿麻煩的，得先下載影片，再用語音辨識軟體做出字幕，最後把日文翻成中文。如果只是想看懂一部影片，實在不用這麼大費周章。</p><p>現在有個比較省事的做法，就是在瀏覽器裝一個能即時翻譯影片聲音的擴充功能。</p><h2>打開影片就能翻譯</h2><p>大和字幕（YamatoSub）推出了 Google 瀏覽器即時字幕擴充功能。它辨識的是網頁正在播放的聲音，不是影片原本的字幕，所以就算連日文字幕都沒有，也可以試著翻譯。</p><p>安裝後照常開啟影片網頁，選好日語和中文，開始翻譯就行。字幕會直接顯示在網頁上，位置可以自己拖曳。如果本身懂一點日文，也可以同時顯示日文和中文字幕，對照著看。</p><p>這個工具方便的地方在於，它不是只能用在 YouTube。除了 YouTube、Bilibili，其他沒有字幕功能的一般影音網站也可以試試看。</p><p>當然，即時翻譯也不是萬能的。背景音樂太大聲、對白聽不清楚時，辨識結果可能會出錯。部分有版權保護的網頁影片，也可能無法讀取聲音。</p><h2>如果影片已經下載到電腦了呢？</h2><p>這種情況可以直接使用大和字幕網站上的影音轉字幕工具，上傳影片後產生一份日文 SRT 字幕，再翻成中文。</p><p>手上如果已經有日文字幕，就更簡單了。直接上傳字幕檔翻譯，原本的時間軸不用重做。</p><p>不過，如果平常主要是在網路上看影片，裝一個即時字幕擴充功能還是方便許多。畢竟大部分時候，我們只是想知道影片裡的人在說什麼，不是真的要做出一份完整的字幕檔。</p><p>大和字幕官網：<a href=\"https://www.yamatosub.com/\">https://www.yamatosub.com/</a></p>",
+      "seoTitle": "日本成人影片沒有中文字幕｜日語影片即時翻譯",
+      "seoDescription": "日本影片找不到中文字幕時，可用大和字幕的瀏覽器擴充功能即時翻譯日語對白，也能替電腦裡的影片產生字幕。"
+    },
+    "ja": {
+      "title": "日本の成人向け動画に中国語字幕がないとき、ダウンロードせずに翻訳する方法",
+      "excerpt": "日本の動画に中国語字幕が見つからないなら、YamatoSubのChrome拡張機能を試してみてください。再生中の日本語音声を認識し、その場で字幕を翻訳できます。",
+      "content": "<p>日本の動画を中国語字幕付きで見たいと思っても、ちょうどいい字幕が見つかるとは限りません。特に日本の成人向け動画などは、そもそも字幕が配布されていないこともあります。やっと字幕を見つけたのに、再生してみるとセリフと表示のタイミングが合わない、ということも珍しくありません。</p><p>これまでは、動画を保存して音声認識ソフトで文字起こしをし、さらに日本語を中国語に翻訳する必要がありました。ただ内容を知りたいだけなら、そこまで手間をかける必要はないはずです。</p><p>ブラウザで動画の音声を直接翻訳する拡張機能を使えば、もっと手軽に字幕を表示できます。</p><h2>動画を開いたまま翻訳できる</h2><p>大和字幕（YamatoSub）には、Chromeで使えるリアルタイム字幕翻訳の拡張機能があります。既存の字幕を読み取るのではなく、ウェブページで再生されている音声を認識する仕組みです。元の動画に日本語字幕すらなくても試せます。</p><p>インストールしたら、いつもどおり動画のページを開き、音声言語を日本語、翻訳先を中国語に設定して翻訳を開始します。字幕はページ上に表示され、邪魔にならない位置に移動できます。中国語の勉強などで原文も確認したい場合は、日本語と中国語の両方を表示すると便利です。</p><p>YouTube専用のツールではないのも特徴です。YouTubeやBilibiliのほか、字幕機能がない一般の動画サイトでも試せます。</p><p>ただし、リアルタイム翻訳がどんな動画でもうまくいくわけではありません。BGMが大きかったり、声が小さかったりすると認識を間違えることがあります。著作権保護の仕組みがある動画では、音声を取得できない場合もあります。</p><h2>パソコンに保存してある動画の場合は？</h2><p>YamatoSubの音声・動画から字幕を作成する機能を使って、日本語のSRTファイルを作り、その後で中国語に翻訳する方法があります。</p><p>すでに日本語の字幕ファイルがあるなら、さらに簡単です。字幕だけをアップロードして翻訳すれば、元のタイムコードを作り直す必要はありません。</p><p>普段ブラウザで動画を見ることが多いなら、リアルタイム字幕のほうが手軽でしょう。毎回きちんとした字幕ファイルを作りたいわけではなく、話している内容が分かれば十分ということも多いからです。</p><p>YamatoSub公式サイト：<a href=\"https://www.yamatosub.com/\">https://www.yamatosub.com/</a></p>",
+      "seoTitle": "日本の成人向け動画を中国語字幕で見るには｜リアルタイム字幕翻訳",
+      "seoDescription": "中国語字幕がない日本の動画を、YamatoSubのChrome拡張機能でリアルタイム翻訳。保存済みの動画から字幕ファイルを作る方法も紹介します。"
+    },
+    "en": {
+      "title": "Japanese adult videos without subtitles? Try live translation without downloading",
+      "excerpt": "If you can't find subtitles for a Japanese video, YamatoSub's Chrome extension can transcribe the Japanese dialogue and translate it while you watch.",
+      "content": "<p>If you watch Japanese videos, you&#39;ve probably run into this before: you find the video you want, but there&#39;s no translation. Some Japanese adult videos don&#39;t have subtitle files available at all. Even when you manage to find one, it might be for a different cut of the video, with dialogue that doesn&#39;t line up with what&#39;s on screen.</p><p>Getting around this used to take quite a bit of work. You&#39;d have to download the video, run it through speech recognition software, and then translate the Japanese transcript. That&#39;s a lot of effort if all you want to do is understand what people are saying.</p><p>A simpler option is a browser extension that translates the audio as the video plays.</p><h2>Open the video and start translating</h2><p>YamatoSub has a live subtitle extension for Chrome. It doesn&#39;t need the video to have captions of its own. It listens to the audio playing on the web page, so you can try it even if there are no Japanese subtitles to begin with.</p><p>Once it&#39;s installed, open the video as usual, select Japanese as the spoken language, and choose your preferred translation language from the available options. Start the translation and the subtitles will appear on the page. You can drag them somewhere more convenient. If you know a little Japanese, you can also display the original text alongside the translation.</p><p>One handy thing about the extension is that it isn&#39;t built exclusively for YouTube. You can try it on YouTube, Bilibili, and other video websites that don&#39;t offer captions.</p><p>Live translation isn&#39;t perfect, of course. Loud background music or quiet dialogue can lead to transcription errors. Some protected video players may also prevent the extension from accessing the audio.</p><h2>What if the video is already on your computer?</h2><p>YamatoSub also has an audio and video transcription tool that can create a Japanese SRT subtitle file from a saved video. If you need Chinese subtitles, you can then translate that file into Simplified or Traditional Chinese using its subtitle translation tool.</p><p>Already have a Japanese subtitle file? You can skip the transcription step and translate the file directly into one of those supported languages, keeping the original timing.</p><p>For videos you mostly watch online, though, a live subtitle extension saves a lot of work. Most of the time, you just want to follow the conversation, not produce a complete subtitle file.</p><p>YamatoSub: <a href=\"https://www.yamatosub.com/\">https://www.yamatosub.com/</a></p>",
+      "seoTitle": "Japanese Adult Videos Without Subtitles | Live Video Translation",
+      "seoDescription": "Can't find subtitles for a Japanese video? Use YamatoSub's Chrome extension to translate spoken Japanese as it plays, or create subtitles for a saved video."
+    }
+  }
+}

@@ -969,7 +969,7 @@
   {
     "topic": "日本视频没有中文字幕时如何使用浏览器实时翻译",
     "intent": "教程",
-    "status": "pending",
+    "status": "used",
     "targetAudience": "希望直接在网页上看懂日语视频的用户",
     "primaryNeed": "无需下载视频或先制作字幕文件，了解网页实时字幕的适用范围",
     "articleType": "产品使用",
@@ -980,7 +980,10 @@
     "productStage": "current-needs-verification",
     "publishedUrl": null,
     "editorialTitle": "日本成人视频没有中文字幕，不下载视频也能翻译",
-    "editorialTrack": "产品使用"
+    "editorialTrack": "产品使用",
+    "usedAt": "2026-12-25",
+    "articleSlug": "japanese-adult-video-chinese-subtitles",
+    "articleTitle": "日本成人视频没有中文字幕，不下载视频也能翻译"
   }
 ]
 
