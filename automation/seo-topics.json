@@ -965,6 +965,22 @@
     "usedAt": "2026-10-10",
     "articleSlug": "load-local-subtitles-in-xunlei-player",
     "articleTitle": "迅雷播放器怎么加载下载的字幕？"
+  },
+  {
+    "topic": "日本视频没有中文字幕时如何使用浏览器实时翻译",
+    "intent": "教程",
+    "status": "pending",
+    "targetAudience": "希望直接在网页上看懂日语视频的用户",
+    "primaryNeed": "无需下载视频或先制作字幕文件，了解网页实时字幕的适用范围",
+    "articleType": "产品使用",
+    "contentFocus": "网页实时字幕",
+    "writingForm": "操作",
+    "verificationRequirement": "核验当前官方实时插件的支持范围与限制；与官网已有本地字幕制作教程区分，不承诺所有网页均可用。",
+    "productEntry": "/live",
+    "productStage": "current-needs-verification",
+    "publishedUrl": null,
+    "editorialTitle": "日本成人视频没有中文字幕，不下载视频也能翻译",
+    "editorialTrack": "产品使用"
   }
 ]
 
