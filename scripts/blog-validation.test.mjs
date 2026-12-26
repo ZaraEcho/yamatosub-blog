@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync,writeFileSync,mkdirSync,rmSync } from 'node:fs';
+import { mkdtempSync,writeFileSync,mkdirSync,rmSync,readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -94,4 +94,35 @@ test('one-time repair workflow can only be added in configuration PR',()=>{
   for(const status of ['M','D','R','T'])assert.throws(()=>validateChanges([{status,path}]));
   assert.throws(()=>validateChanges([...changes(),{status:'A',path}]),/article PR scope/);
   assert.throws(()=>validateChanges([{status:'A',path:'.github/workflows/yamatosub-second-blog-backfill.yml'}]),/configuration scope/);
+});
+
+test('fixed manual repair workflow uses exact immutable source, existing id, and four-language receipts',async()=>{
+  const workflow=readFileSync(new URL('../.github/workflows/yamatosub-first-blog-backfill.yml',import.meta.url),'utf8');
+  const triggers=workflow.split('\npermissions:')[0];
+  assert.match(triggers,/workflow_dispatch:/);assert.doesNotMatch(triggers,/\b(push|pull_request|schedule):/);
+  assert.match(workflow,/github\.event_name == 'workflow_dispatch' && github\.ref == 'refs\/heads\/main' && inputs\.confirm_release == 'deployed-and-approved'/);
+  assert.match(workflow,/default: not-yet/);assert.match(workflow,/cancel-in-progress: false/);
+  assert.match(workflow,/permissions:\n  contents: read\n/);
+  const script=workflow.split("node --input-type=module <<'JS'\n")[1].split('\n          JS')[0].split('\n').map(line=>line.slice(10)).join('\n').replace("import {readFileSync} from 'node:fs';","").replace("import {execFileSync} from 'node:child_process';","");
+  const execute=new (Object.getPrototypeOf(async function(){}).constructor)('readFileSync','execFileSync','process','fetch','console','AbortSignal',script);
+  const path='automation/blog-inbox/2026-12-25-japanese-adult-video-chinese-subtitles.json';
+  const original=JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'utf8'));
+  const sha='a2368fe023fd2fa56678bd767da087866b537aae',hash='875fb7052d385151745b98fc98a8869a97c9a6a3',id='77e7b5db-c8fd-448c-81d8-98c3c46ef758',slug=original.slug;
+  const validReceipt={ok:true,id,slug,status:'published',translations:['zh-CN','zh-TW','ja','en'].map(locale=>({locale,contentId:id,slug,status:'published'}))};
+  const env={IMPORT_URL:'https://www.yamatosub.com/api/internal/blog-import',IMPORT_TOKEN:'synthetic-only'};
+  async function simulate({receipt=validReceipt,overrides={},commit=sha,blob=hash,http=200,nonJson=false}={}){
+    let calls=0,logs=[];
+    const promise=execute((file)=>{assert.equal(file,path);return JSON.stringify(original);},(program,args)=>{assert.equal(program,'git');if(args[0]==='rev-parse')return commit;assert.deepEqual(args,['hash-object',path]);return blob;},{env:{...env,...overrides}},async(url,options)=>{
+      calls++;assert.equal(url,env.IMPORT_URL);assert.equal(options.method,'POST');assert.equal(options.redirect,'error');assert.equal(options.headers.Authorization,'Bearer synthetic-only');assert.deepEqual(JSON.parse(options.body),{...original,existingArticleId:id});
+      return {ok:http===200,status:http,json:async()=>{if(nonJson)throw Error('invalid');return receipt;}};
+    },{log:x=>logs.push(x)},{timeout:()=>null});
+    return {promise,readCalls:()=>calls,logs};
+  }
+  let result=await simulate();await result.promise;assert.equal(result.readCalls(),1);assert.equal(JSON.parse(result.logs[0]).translations.length,4);assert.ok(!result.logs[0].includes('synthetic-only'));
+  for(const args of [{overrides:{IMPORT_URL:'https://unapproved.example'}},{overrides:{IMPORT_TOKEN:''}},{blob:'bad'},{commit:'bad'}]){
+    result=await simulate(args);await assert.rejects(result.promise);assert.equal(result.readCalls(),0);
+  }
+  for(const args of [{receipt:{ok:true,id,slug,status:'published'}},{receipt:{...validReceipt,translations:validReceipt.translations.slice(0,3)}},{receipt:{...validReceipt,translations:[...validReceipt.translations.slice(0,3),validReceipt.translations[0]]}},{receipt:{...validReceipt,status:'draft'}},{receipt:{...validReceipt,id:'other'}},{receipt:{...validReceipt,translations:[...validReceipt.translations.slice(0,3),{...validReceipt.translations[3],contentId:'other'}]}},{http:400},{nonJson:true}]){
+    result=await simulate(args);await assert.rejects(result.promise);assert.equal(result.readCalls(),1);assert.equal(result.logs.length,0);
+  }
 });
