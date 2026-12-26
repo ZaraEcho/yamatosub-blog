@@ -87,3 +87,11 @@ test('complete translations only; validate every body',()=>{
  validateArticle(a);a.translations.en={...t,content:'<script>bad</script>'};
  assert.throws(()=>validateArticle(a));delete a.translations.en;assert.throws(()=>validateArticle(a));
 });
+
+test('one-time repair workflow can only be added in configuration PR',()=>{
+  const path='.github/workflows/yamatosub-first-blog-backfill.yml';
+  assert.equal(validateChanges([{status:'A',path}]),'configuration');
+  for(const status of ['M','D','R','T'])assert.throws(()=>validateChanges([{status,path}]));
+  assert.throws(()=>validateChanges([...changes(),{status:'A',path}]),/article PR scope/);
+  assert.throws(()=>validateChanges([{status:'A',path:'.github/workflows/yamatosub-second-blog-backfill.yml'}]),/configuration scope/);
+});

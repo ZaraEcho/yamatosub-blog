@@ -114,7 +114,7 @@ export function validateChanges(changes) {
   if(articles.length){check(articles.length<=DAILY_LIMIT&&articles.every(c=>c.status==='A'),'one NEW article required');check(changes.length===articles.length+1&&changes.some(c=>c.path==='automation/seo-topics.json'&&c.status==='M'),'article PR scope violation');return 'article';}
   // Restore this exact importer path only as a human-reviewed configuration addition.
   // Existing importer edits and any mixture with article data remain forbidden.
-  check(changes.every(c=>CONFIG.has(c.path)||(c.status==='A'&&c.path==='.github/workflows/yamatosub-blog-import.yml')),'configuration scope violation');return 'configuration';
+  check(changes.every(c=>CONFIG.has(c.path)||(c.status==='A'&&['.github/workflows/yamatosub-blog-import.yml','.github/workflows/yamatosub-first-blog-backfill.yml'].includes(c.path))),'configuration scope violation');return 'configuration';
 }
 export function validateDuplicates(a,existing) {
   for(const b of existing)check(a.slug!==b.slug&&a.title.toLowerCase()!==b.title.toLowerCase(),'duplicate article title/slug');
