@@ -1,0 +1,67 @@
+name: Repair first YamatoSub blog translations
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_release:
+        description: "Only after the multilingual importer is deployed and this existing article repair is approved"
+        required: true
+        default: not-yet
+        type: choice
+        options: [not-yet, deployed-and-approved]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yamatosub-first-blog-translation-repair-20261225
+  cancel-in-progress: false
+
+jobs:
+  repair-first:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.confirm_release == 'deployed-and-approved'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a2368fe023fd2fa56678bd767da087866b537aae
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Backfill only the existing article translations
+        env:
+          IMPORT_URL: ${{ secrets.YAMATOSUB_BLOG_IMPORT_URL }}
+          IMPORT_TOKEN: ${{ secrets.YAMATOSUB_BLOG_IMPORT_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const slug='japanese-adult-video-chinese-subtitles';
+          const id='77e7b5db-c8fd-448c-81d8-98c3c46ef758';
+          const path='automation/blog-inbox/2026-12-25-'+slug+'.json';
+          const locales=['zh-CN','zh-TW','ja','en'];
+          function validateReceipt(data) {
+            if(!data||data.ok!==true||data.id!==id||data.slug!==slug||data.status!=='published'||!Array.isArray(data.translations)||data.translations.length!==4)throw Error('Four-language repair not confirmed');
+            const seen=new Set();
+            for(const item of data.translations){
+              if(!item||!locales.includes(item.locale)||seen.has(item.locale)||item.contentId!==id||item.slug!==slug||item.status!=='published')throw Error('Four-language receipt does not match the existing article');
+              seen.add(item.locale);
+            }
+          }
+          const {IMPORT_URL:url,IMPORT_TOKEN:token}=process.env;
+          if(url!=='https://www.yamatosub.com/api/internal/blog-import'||!token)throw Error('Approved import endpoint or token unavailable');
+          if(execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim()!=='a2368fe023fd2fa56678bd767da087866b537aae')throw Error('Unexpected source commit');
+          if(execFileSync('git',['hash-object',path],{encoding:'utf8'}).trim()!=='875fb7052d385151745b98fc98a8869a97c9a6a3')throw Error('Unexpected approved article blob');
+          const article=JSON.parse(readFileSync(path,'utf8'));
+          if(article.slug!==slug||Object.hasOwn(article,'existingArticleId')||Object.keys(article.translations||{}).sort().join(',')!=='en,ja,zh-TW')throw Error('Unexpected original article');
+          // No automatic retry. The server may commit despite a lost response.
+          const response=await fetch(url,{method:'POST',redirect:'error',signal:AbortSignal.timeout(60000),headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({...article,existingArticleId:id})});
+          let data;try{data=await response.json();}catch{throw Error('Non-JSON repair response; inspect existing article before any retry');}
+          if(!response.ok)throw Error('HTTP '+response.status+' repair rejected; inspect existing article before any retry');
+          validateReceipt(data);
+          console.log(JSON.stringify({ok:true,id,slug,status:'published',translations:data.translations.map(item=>({locale:item.locale,contentId:id,slug,status:'published'}))}));
+          JS
