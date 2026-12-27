@@ -988,7 +988,7 @@
   {
     "topic": "普通外国网页视频怎么用浏览器直接翻译成中文",
     "intent": "教程",
-    "status": "pending",
+    "status": "used",
     "targetAudience": "在国外网站浏览普通外语视频、采访、教程或新闻的用户",
     "primaryNeed": "区分浏览器网页文字翻译和视频声音实时翻译，直接使用扩充工具",
     "articleType": "产品使用",
@@ -999,7 +999,10 @@
     "productStage": "current-needs-verification",
     "publishedUrl": null,
     "editorialTitle": "网页视频怎么翻译成中文？不用下载，边看边翻译",
-    "editorialTrack": "产品使用"
+    "editorialTrack": "产品使用",
+    "usedAt": "2026-12-27",
+    "articleSlug": "translate-web-video-without-downloading",
+    "articleTitle": "网页视频怎么翻译成中文？不用下载，边看边翻译"
   }
 ]
 
