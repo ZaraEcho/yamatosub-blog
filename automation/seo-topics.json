@@ -984,6 +984,22 @@
     "usedAt": "2026-12-25",
     "articleSlug": "japanese-adult-video-chinese-subtitles",
     "articleTitle": "日本成人视频没有中文字幕，不下载视频也能翻译"
+  },
+  {
+    "topic": "普通外国网页视频怎么用浏览器直接翻译成中文",
+    "intent": "教程",
+    "status": "pending",
+    "targetAudience": "在国外网站浏览普通外语视频、采访、教程或新闻的用户",
+    "primaryNeed": "区分浏览器网页文字翻译和视频声音实时翻译，直接使用扩充工具",
+    "articleType": "产品使用",
+    "contentFocus": "普通外国网页视频实时翻译步骤",
+    "writingForm": "操作",
+    "verificationRequirement": "核对官网实时字幕插件当前操作及适用限制；聚焦普通多语言网页视频，与首篇特定日语场景和旧YouTube原生字幕功能教程区分。",
+    "productEntry": "/live",
+    "productStage": "current-needs-verification",
+    "publishedUrl": null,
+    "editorialTitle": "网页视频怎么翻译成中文？不用下载，边看边翻译",
+    "editorialTrack": "产品使用"
   }
 ]
 
