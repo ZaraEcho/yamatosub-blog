@@ -1,0 +1,40 @@
+{
+  "title": "网页视频怎么翻译成中文？不用下载，边看边翻译",
+  "excerpt": "网页上的外国视频没有字幕，也可以直接翻译里面的声音。用大和字幕插件就能在谷歌浏览器里显示中文字幕。",
+  "content": "<p>在国外网站上看到一段感兴趣的视频，顺手点一下浏览器自带的网页翻译，结果标题、评论区都变成中文了，视频里的人还是在说英语。其实网页翻译和视频翻译是两回事，前者翻译的是页面上的文字，并不会去听视频里的声音。</p><p>如果这个视频没有自带字幕，可以用专门识别网页声音的插件。大和字幕（YamatoSub）就有这样一个工具，安装在谷歌浏览器里，打开视频就能用，不需要把视频下载下来再上传到翻译网站。</p><h2>插件怎么用</h2><p>先到<a href=\"https://www.yamatosub.com/live\">大和字幕的实时字幕插件页面</a>，通过页面上的安装入口添加插件。安装好以后，可以把它固定在浏览器右上角，以后看视频的时候就不用再找了。</p><ol><li>打开要翻译的视频网页，让视频正常播放。</li><li>点击大和字幕插件，选好视频里的语言和想看的语言。比如英语翻译成简体中文。</li><li>开始翻译，识别出来的字幕就会显示在网页上。</li></ol><p>如果字幕刚好挡住了画面里的文字，把字幕框拖到旁边就行。也可以同时显示英语原文和中文。中途去做别的事情，可以先暂停翻译，回来再继续，看完记得停止。</p><h2>不用下载，也不代表所有视频都能翻译</h2><p>这个插件是通过网页播放的声音来生成字幕的。有些受版权保护的视频，浏览器不一定允许插件读取音频。另外，实时翻译需要一点处理时间，字幕比说话声慢一点是有可能的。</p><p>第一次使用可以先找一段一两分钟的外国视频试试，看看识别效果和字幕显示是否符合自己的习惯。插件有试用额度时可以先体验，后续的积分费用以插件界面显示的规则为准。</p><p>如果只是临时看一段采访、教程或者海外新闻，直接翻译网页视频就够用了。没必要为了看懂几句话，专门在电脑里存一堆视频文件。</p>",
+  "seoTitle": "网页视频怎么实时翻译成中文｜谷歌浏览器字幕插件",
+  "seoDescription": "不下载视频、不找字幕文件，在电脑版谷歌浏览器中使用大和字幕实时翻译网页视频，支持双语显示和字幕位置调整。",
+  "slug": "translate-web-video-without-downloading",
+  "category": "软件工具",
+  "tags": [
+    "大和字幕",
+    "网页视频翻译",
+    "实时字幕",
+    "谷歌浏览器",
+    "双语字幕"
+  ],
+  "source": "codex-scheduled-task",
+  "translations": {
+    "zh-TW": {
+      "title": "網頁影片怎麼翻成中文？不用下載，邊看邊翻譯",
+      "excerpt": "國外網站的影片沒有字幕，也能直接翻譯裡面的聲音。用大和字幕擴充功能就能在 Google 瀏覽器顯示中文字幕。",
+      "content": "<p>在國外網站看到一段有興趣的影片，順手按下瀏覽器的網頁翻譯，結果標題、留言都變中文了，影片裡的人還是在講英文。其實網頁翻譯和影片翻譯是兩回事，前者處理的是頁面上的文字，不會去聽影片的聲音。</p><p>如果影片本身沒有字幕，可以用專門辨識網頁聲音的擴充功能。大和字幕（YamatoSub）就有這樣的工具，裝在 Google 瀏覽器裡，打開影片就能用，不必先下載再上傳到翻譯網站。</p><h2>擴充功能怎麼用？</h2><p>先到<a href=\"https://www.yamatosub.com/live\">大和字幕即時字幕擴充功能頁面</a>，透過頁面上的安裝入口加入擴充功能。裝好後可以把它釘選在瀏覽器右上角，下次看影片就不用再找。</p><ol><li>打開要翻譯的影片網頁，讓影片正常播放。</li><li>點選大和字幕擴充功能，選好影片語言和想看的語言，例如英文翻成繁體中文。</li><li>開始翻譯，辨識出的字幕就會顯示在網頁上。</li></ol><p>如果字幕剛好擋住畫面裡的字，把字幕框拖到旁邊就好。也可以同時顯示英文原文和中文。中途有事要忙，可以先暫停翻譯，回來再繼續，看完記得停止。</p><h2>不用下載，不代表每部影片都能翻譯</h2><p>這個工具是透過網頁播放的聲音產生字幕。有些受版權保護的影片，瀏覽器不一定允許擴充功能讀取音訊。另外，即時翻譯需要一點處理時間，字幕比聲音慢一點也有可能。</p><p>第一次使用可以先找一段一兩分鐘的外語影片，看看辨識效果和字幕顯示合不合自己的習慣。有試用額度時可以先體驗，之後的點數費用以擴充功能顯示的規則為準。</p><p>如果只是臨時想看一段訪談、教學或國外新聞，直接翻譯網頁影片就夠了。不用為了看懂幾句話，在電腦裡存一堆影片檔。</p>",
+      "seoTitle": "網頁影片即時翻譯成中文｜Google 瀏覽器字幕擴充功能",
+      "seoDescription": "不用下載影片或找字幕檔，透過電腦版 Google 瀏覽器的大和字幕擴充功能即時翻譯影片，支援雙語顯示及字幕位置調整。"
+    },
+    "ja": {
+      "title": "海外のウェブ動画を翻訳するなら、ダウンロードせずに字幕を出す方法もある",
+      "excerpt": "字幕のない海外動画でも、再生中の音声を翻訳する方法があります。YamatoSubのChrome拡張機能なら、ウェブページ上で翻訳字幕を表示できます。",
+      "content": "<p>海外サイトで面白そうな動画を見つけ、ブラウザのページ翻訳を使ってみたら、タイトルもコメント欄も日本語になったのに、動画の中では英語のまま。そんな経験はないでしょうか。ページ翻訳が対象にしているのはページ上の文字で、動画の音声までは翻訳してくれません。</p><p>元の動画に字幕がない場合は、ウェブページの音声を認識する拡張機能を使う方法があります。YamatoSubはChromeに追加して使えるツールです。動画をいったん保存し、翻訳サイトにアップロードする必要はありません。</p><h2>使い方は簡単</h2><p>まずは<a href=\"https://www.yamatosub.com/live\">YamatoSubのリアルタイム字幕拡張機能のページ</a>からインストールします。Chromeの右上にピン留めしておくと、次に動画を見るときもすぐに開けます。</p><ol><li>翻訳したい動画のページを開き、動画を再生します。</li><li>YamatoSubを開き、音声言語と翻訳先の言語を選びます。英語の動画なら音声言語を英語にし、翻訳先は選択肢から希望の言語を選びます。</li><li>翻訳を開始すると、認識された字幕がページ上に表示されます。</li></ol><p>字幕が画面の文字に重なる場合は、字幕枠を少しずらせば大丈夫です。原文と訳文を同時に表示することもできます。途中で席を外すなら一時停止し、戻ったら再開。見終わったら停止しましょう。</p><h2>ダウンロード不要でも、すべての動画に対応するわけではない</h2><p>このツールは再生中の音声から字幕を作ります。著作権保護の仕組みがある動画では、ブラウザが拡張機能による音声取得を許可しないことがあります。また、処理に少し時間がかかるので、実際の声より字幕の表示が遅れることもあります。</p><p>最初は1〜2分ほどの短い海外動画で試してみると、認識精度や字幕の見え方を確認しやすいです。お試し枠が利用できる場合は先に試し、その後のポイント消費については拡張機能の表示を確認してください。</p><p>インタビューや解説動画、海外ニュースをちょっと見たいだけなら、ブラウザ上で翻訳できれば十分なことも多いものです。数行のセリフを知るために、動画ファイルをいくつも保存する必要はありません。</p>",
+      "seoTitle": "ウェブ動画のリアルタイム翻訳｜ダウンロード不要のChrome字幕拡張機能",
+      "seoDescription": "動画や字幕ファイルを保存せず、Chromeで再生中の音声をYamatoSubで翻訳。原文と訳文の同時表示や字幕位置の調整にも対応しています。"
+    },
+    "en": {
+      "title": "How to translate videos in your browser without downloading them",
+      "excerpt": "A foreign-language video doesn't need existing captions to be translated. YamatoSub's Chrome extension can create translated subtitles from the audio as you watch.",
+      "content": "<p>You find an interesting video on a foreign website and click your browser&#39;s built-in page translation. The title and comments are now in English, but the people in the video are still speaking another language. That&#39;s because translating a web page and translating a video are two different things. Page translation works on text, not on the audio coming from a video player.</p><p>If the video doesn&#39;t have captions, an extension that transcribes browser audio can help. YamatoSub is one such tool for Chrome. You can use it while the video plays, rather than downloading a file and uploading it to a translation service.</p><h2>Getting the extension up and running</h2><p>Go to the <a href=\"https://www.yamatosub.com/live\">YamatoSub live subtitle extension page</a> and follow the installation link. Once it&#39;s installed, you can pin it to the Chrome toolbar so it&#39;s easy to find next time.</p><ol><li>Open the page with the video you want to translate and start playing it.</li><li>Open YamatoSub and select the spoken language and a translation language from the available options. For a Japanese interview, for instance, select Japanese as the source.</li><li>Start the translation. The subtitles will appear directly on the web page.</li></ol><p>If the subtitle box covers something important, drag it out of the way. You can display the original text and translation together, too. Pause translation if you&#39;re stepping away, resume when you come back, and stop it when you&#39;re done watching.</p><h2>No download doesn&#39;t mean every video will work</h2><p>The extension generates subtitles from the audio playing on the page. With some copyright-protected videos, the browser may not allow an extension to access that audio. Live translation also takes a little processing time, so the subtitles can lag behind the speaker.</p><p>Try it on a short video first, perhaps a clip that&#39;s only a minute or two long. That gives you a chance to see how accurate the transcription is and whether the subtitle display works for you. If a trial allowance is available, you can use that first. Check the extension for the current credit charges afterward.</p><p>If you&#39;re just watching a quick interview, tutorial, or overseas news clip, translating it in the browser may be all you need. There&#39;s no reason to fill your downloads folder just to understand a few sentences.</p>",
+      "seoTitle": "Translate Web Videos in Real Time | Chrome Subtitle Extension",
+      "seoDescription": "Translate web videos in Chrome without downloading them or finding subtitle files. YamatoSub supports bilingual subtitles and adjustable subtitle placement."
+    }
+  }
+}
