@@ -1003,6 +1003,22 @@
     "usedAt": "2026-12-27",
     "articleSlug": "translate-web-video-without-downloading",
     "articleTitle": "网页视频怎么翻译成中文？不用下载，边看边翻译"
+  },
+  {
+    "topic": "YouTube 以外的网站视频如何使用实时字幕翻译及排查兼容问题",
+    "intent": "教程",
+    "status": "pending",
+    "targetAudience": "在多个视频和课程网站观看外语内容、遇到现有字幕插件不兼容的用户",
+    "primaryNeed": "区分依赖原生字幕和直接识别网页音频的工具，判断换网站后字幕不出现的原因",
+    "articleType": "产品使用",
+    "contentFocus": "跨网站实时字幕兼容与音频排查",
+    "writingForm": "解释",
+    "verificationRequirement": "核对现有官网实时字幕插件支持范围，明确原字幕与音频识别差异、DRM限制，不保证所有网站支持，不绕过播放限制；与第二组普通网页视频具体操作区分。",
+    "productEntry": "/live",
+    "productStage": "current-needs-verification",
+    "publishedUrl": null,
+    "editorialTitle": "除了 YouTube，其他网站的视频也能实时翻译吗？",
+    "editorialTrack": "产品使用"
   }
 ]
 
