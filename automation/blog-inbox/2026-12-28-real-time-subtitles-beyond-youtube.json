@@ -1,0 +1,39 @@
+{
+  "title": "除了 YouTube，其他网站的视频也能实时翻译吗？",
+  "excerpt": "不少字幕插件只能翻译 YouTube 上已有的字幕。对于其他没有字幕的网页视频，可以尝试直接识别声音的实时字幕工具。",
+  "content": "<p>YouTube 上看外国视频还算方便，很多视频有自动字幕，点几下就能翻译成中文。但换到一个日本新闻网站，或者某个国外的课程网站，可能连字幕按钮都找不到。之前在 YouTube 上用得挺好的字幕翻译插件，到了这些网站也不一定能用。</p><p>原因很简单：有些插件只是把视频平台已经生成的字幕翻译了一遍。换个网站，没有现成的字幕给它读，它就没东西可翻译了。</p><p>大和字幕的谷歌浏览器插件走的是另一条路。它识别的是网页正在播放的声音，然后生成原文和译文。比如在 Bilibili 上看一段没有中文字幕的日本采访，或者在国外网站上看一段英语教学视频，都可以试试这个方法。原视频有没有字幕，并不是使用这个插件的前提。</p><h2>换了网站，为什么字幕不出来？</h2><p>可以先确认视频是不是正在播放、有没有声音，以及插件里选的识别语言对不对。日语视频选成英语，出来的结果肯定容易出问题。如果这些都没问题，不妨换一个普通的网页视频试一下。</p><p>有时候在一个网站能用，换到另一个网站就不行。这可能是播放器的限制，尤其是采用 DRM 数字版权保护的视频。大和字幕不保证每个网站都能识别，也没有必要为了翻译去绕过网站的播放限制。</p><p>如果 YouTube 本身提供的中文字幕已经挺好用，继续用就行。大和字幕更适合那些没有字幕、字幕不全，或者经常需要换网站看外语视频的人。</p><p><a href=\"https://www.yamatosub.com/live\">大和字幕实时字幕插件</a>可以在电脑版谷歌浏览器中使用，支持日语、英语、普通话等识别语言，具体可选的翻译语言可以在插件里查看。</p>",
+  "seoTitle": "非 YouTube 网页视频实时翻译｜普通视频网站字幕插件",
+  "seoDescription": "介绍大和字幕谷歌浏览器插件在 YouTube、Bilibili 及普通网页视频上的使用方式，以及没有字幕或无法读取音频时的排查方法。",
+  "slug": "real-time-subtitles-beyond-youtube",
+  "category": "软件工具",
+  "tags": [
+    "大和字幕",
+    "实时字幕",
+    "网页视频翻译",
+    "YouTube"
+  ],
+  "source": "codex-scheduled-task",
+  "translations": {
+    "zh-TW": {
+      "title": "除了 YouTube，其他網站的影片也能即時翻譯嗎？",
+      "excerpt": "不少字幕擴充功能只能翻譯 YouTube 已有的字幕。其他沒有字幕的網頁影片，可以試試直接辨識聲音的即時字幕工具。",
+      "content": "<p>在 YouTube 看外語影片還算方便，很多影片有自動字幕，點幾下就能翻成中文。但換到日本新聞網站，或是國外的線上課程網站，可能連字幕按鈕都找不到。原本在 YouTube 用得很順的字幕翻譯擴充功能，到了這些網站也不一定能用。</p><p>原因很簡單：有些工具只是把影音平台已經產生的字幕再翻譯一次。換個網站，沒有現成字幕可以讀，它就沒東西可翻了。</p><p>大和字幕的 Google 瀏覽器擴充功能用的是另一種方式。它直接辨識網頁播放的聲音，再產生原文和譯文。像是在 Bilibili 看一段沒有中文字幕的日本訪談，或在國外網站看英文教學影片，都可以試試這個方法。原影片有沒有字幕，並不是使用它的前提。</p><h2>換了網站，怎麼沒有字幕？</h2><p>可以先確認影片是否正在播放、有沒有聲音，以及擴充功能選的辨識語言是否正確。日語影片選成英文，結果當然容易出錯。如果這些都沒問題，不妨換一部一般網頁影片測試看看。</p><p>有時在一個網站能用，換到另一個就不行。這可能和播放器限制有關，尤其是採用 DRM 數位版權保護的影片。大和字幕無法保證每個網站都能辨識，也不必為了翻譯而繞過網站的播放限制。</p><p>如果 YouTube 本身提供的中文字幕已經很好用，繼續用就好。大和字幕比較適合那些沒有字幕、字幕不完整，或是常常換網站看外語影片的人。</p><p><a href=\"https://www.yamatosub.com/live\">大和字幕即時字幕擴充功能</a>可在電腦版 Google 瀏覽器使用，支援日語、英語、華語等辨識語言，實際可選的翻譯語言可以在擴充功能裡查看。</p>",
+      "seoTitle": "非 YouTube 影片即時翻譯｜一般影音網站字幕工具",
+      "seoDescription": "介紹大和字幕在 YouTube、Bilibili 及一般網頁影片的使用方式，以及沒有字幕或讀不到音訊時的檢查方法。"
+    },
+    "ja": {
+      "title": "YouTube以外の動画サイトでもリアルタイム字幕翻訳は使える？",
+      "excerpt": "YouTubeにある字幕しか翻訳できない拡張機能もあります。字幕のないウェブ動画なら、音声を直接認識するツールを試してみましょう。",
+      "content": "<p>YouTubeなら自動字幕が付いている動画も多く、数回クリックするだけで翻訳できることがあります。ところが海外のニュースサイトやオンライン講座を開くと、字幕ボタンすら見当たらない。YouTubeで便利に使っていた字幕翻訳ツールが、別のサイトでは使えないこともあります。</p><p>これは、動画サイトが用意した字幕を翻訳するタイプの拡張機能があるためです。元の字幕がなければ、翻訳するテキストもありません。</p><p>YamatoSubのChrome拡張機能は、ページ上で再生される音声を認識して原文と訳文を表示するタイプです。たとえばBilibiliのインタビュー動画や、海外サイトの英語の解説動画など、元の字幕が用意されていない場合でも試せます。</p><h2>サイトを変えたら字幕が出なくなった</h2><p>まずは動画が再生されているか、音声が出ているか、認識言語の設定が合っているかを確認してみてください。日本語の音声を英語として認識させれば、結果がうまくいかないのも当然です。設定に問題がなければ、別の一般的なウェブ動画で試してみましょう。</p><p>あるサイトでは使えるのに、別のサイトでは使えないこともあります。プレーヤーの仕様やDRM（デジタル著作権管理）による制限が原因かもしれません。YamatoSubはすべてのサイトで音声を取得できることを保証していません。翻訳のために再生制限を回避する必要もありません。</p><p>YouTubeの標準字幕で十分なら、そのまま使うのが手軽です。YamatoSubは、字幕がない動画や、字幕が不十分な動画をよく見る人、いろいろなサイトで外国語の動画を見る人に向いています。</p><p><a href=\"https://www.yamatosub.com/live\">YamatoSubのリアルタイム字幕拡張機能</a>はパソコン版Chromeで利用でき、日本語、英語、中国語（普通話）などの音声認識に対応しています。選べる翻訳先は拡張機能で確認できます。</p>",
+      "seoTitle": "YouTube以外の動画をリアルタイム翻訳｜ウェブ動画の字幕ツール",
+      "seoDescription": "YamatoSubのChrome拡張機能をYouTube、Bilibili、一般の動画サイトで使う方法と、字幕が出ないときの確認ポイントを紹介します。"
+    },
+    "en": {
+      "title": "Live subtitle translation isn't just for YouTube",
+      "excerpt": "Some subtitle extensions only translate captions that YouTube already provides. For other web videos without captions, try a tool that works directly with the audio.",
+      "content": "<p>Watching foreign-language videos on YouTube is fairly easy. Many have automatic captions, and sometimes you can translate those captions in a couple of clicks. Switch to a Japanese news site or an overseas course platform, though, and there might not even be a captions button. An extension that worked perfectly on YouTube may not work there at all.</p><p>The reason is simple. Some subtitle extensions translate captions that the video platform has already generated. On a site without captions, there&#39;s nothing for them to translate.</p><p>YamatoSub&#39;s Chrome extension takes a different approach. It transcribes the audio playing on the web page, then displays the original text and its translation. You could try it on an interview on Bilibili or a foreign-language tutorial on another website. The original video doesn&#39;t need to have subtitles.</p><h2>Why aren&#39;t subtitles showing up on another site?</h2><p>First, check that the video is actually playing, that it has audible sound, and that you&#39;ve selected the right spoken language. If you tell the extension to recognize English when the speaker is talking in Japanese, the results are likely to be poor. If those settings look right, try another ordinary web video to see whether the problem is specific to that site.</p><p>Sometimes an extension works on one site but not another because of how the player handles audio, especially with digital rights management (DRM). YamatoSub can&#39;t guarantee audio access on every site, and there&#39;s no need to bypass playback restrictions just to get a translation.</p><p>If YouTube&#39;s own translated captions already work well for you, keep using them. YamatoSub is more useful when captions are missing or incomplete, or when you regularly watch videos across different websites.</p><p>The <a href=\"https://www.yamatosub.com/live\">YamatoSub live subtitle extension</a> runs in desktop Chrome and supports speech recognition in languages including Japanese, English, and Mandarin. Check the extension for the available translation languages.</p>",
+      "seoTitle": "Live Subtitles for Videos Beyond YouTube | Chrome Extension",
+      "seoDescription": "How to use YamatoSub on YouTube, Bilibili, and other web video sites, and what to check when subtitles don't appear or audio isn't accessible."
+    }
+  }
+}
