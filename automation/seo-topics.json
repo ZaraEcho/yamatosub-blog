@@ -1007,7 +1007,7 @@
   {
     "topic": "YouTube 以外的网站视频如何使用实时字幕翻译及排查兼容问题",
     "intent": "教程",
-    "status": "pending",
+    "status": "used",
     "targetAudience": "在多个视频和课程网站观看外语内容、遇到现有字幕插件不兼容的用户",
     "primaryNeed": "区分依赖原生字幕和直接识别网页音频的工具，判断换网站后字幕不出现的原因",
     "articleType": "产品使用",
@@ -1018,7 +1018,10 @@
     "productStage": "current-needs-verification",
     "publishedUrl": null,
     "editorialTitle": "除了 YouTube，其他网站的视频也能实时翻译吗？",
-    "editorialTrack": "产品使用"
+    "editorialTrack": "产品使用",
+    "usedAt": "2026-12-28",
+    "articleSlug": "real-time-subtitles-beyond-youtube",
+    "articleTitle": "除了 YouTube，其他网站的视频也能实时翻译吗？"
   }
 ]
 
