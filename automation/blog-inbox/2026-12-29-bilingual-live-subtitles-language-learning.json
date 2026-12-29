@@ -1,0 +1,39 @@
+{
+  "title": "看日语视频练听力，可以把日文和中文字幕一起打开",
+  "excerpt": "学日语或英语时，不一定要在原声和中文字幕之间二选一。大和字幕实时插件可以把原文和译文同时显示在视频上。",
+  "content": "<p>学日语的人可能有过这种感觉：看着课本里的句子都认识，换成日本人聊天的视频，听了半天却没听出几个词。开中文字幕吧，眼睛一直盯着中文看；把字幕关掉吧，视频讲了什么又不知道。</p><p>其实可以试试双语字幕。比如视频里的人说了一句「そういうことだったんですね」，上面显示日文，下面显示中文。先听一遍声音，再看自己有没有听对，实在不懂的时候才看下面的翻译。这样比一直盯着中文字幕更容易注意到原来的说法。</p><p>麻烦的是，不是每个日本博主都会给视频加日文字幕，更别说中日双语字幕了。尤其是一些生活记录和街头采访，想找到现成的双语字幕基本靠运气。</p><p>大和字幕的<a href=\"https://www.yamatosub.com/live\">实时字幕插件</a>可以用来补上这部分。它能在网页视频播放时识别日语对白，翻译成中文，并同时显示两种文字。英语视频也可以用类似的方法来练习。字幕的位置可以拖动，不用一直挡在视频原有的字幕上。</p><p>练听力的时候，不妨挑一段自己感兴趣、说话比较清楚的视频。遇到一句有意思的表达，可以暂停视频，回放几次，再查一下不认识的词。实时识别有可能把同音词、人名或者口语听错，别把 AI 给出的每个词都当成标准答案。</p><p>如果你已经有一份日文 SRT 字幕，想以后慢慢看，也可以用大和字幕的字幕文件翻译功能生成中日双语字幕，保存在电脑里。相比实时翻译，这种方式更适合需要反复看的学习材料。</p>",
+  "seoTitle": "日语视频中日双语字幕｜实时字幕翻译与听力练习",
+  "seoDescription": "用大和字幕实时双语字幕对照日语原文和中文译文，适合访谈、生活视频等外语听力练习，也可处理已有 SRT 字幕。",
+  "slug": "bilingual-live-subtitles-language-learning",
+  "category": "日语学习",
+  "tags": [
+    "大和字幕",
+    "双语字幕",
+    "日语学习",
+    "听力练习"
+  ],
+  "source": "codex-scheduled-task",
+  "translations": {
+    "zh-TW": {
+      "title": "看日文影片練聽力，不妨把日文和中文字幕一起打開",
+      "excerpt": "學日文或英文時，不用在原音和中文字幕之間二選一。大和字幕即時字幕工具能同時顯示原文和譯文。",
+      "content": "<p>學日文的人可能有過這種感覺：課本裡的句子明明都看得懂，換成日本人聊天的影片，聽了半天卻沒聽出幾個字。開中文字幕，眼睛就一直盯著中文；把字幕關掉，又不知道影片在講什麼。</p><p>其實可以試試雙語字幕。比如影片裡的人說了一句「そういうことだったんですね」，上面顯示日文，下面顯示中文。先聽聲音，再看看自己有沒有聽對，真的不懂時才看翻譯。比起一直盯著中文字幕，這樣更容易注意到原本的說法。</p><p>麻煩的是，不是每個日本創作者都會幫影片加上日文字幕，更別說中日雙語字幕了。尤其是一些生活紀錄、街頭訪問，想找到現成的雙語字幕真的要碰運氣。</p><p>大和字幕的<a href=\"https://www.yamatosub.com/live\">即時字幕擴充功能</a>可以補上這部分。它能在網頁影片播放時辨識日語對白，翻成中文，並同時顯示兩種文字。英文影片也可以用類似方式練習。字幕位置能拖曳，不用一直擋住影片原有的字幕。</p><p>練聽力時，不妨挑一段自己有興趣、說話比較清楚的影片。遇到有意思的說法，可以暫停、重播幾次，再查不認識的單字。即時辨識有可能聽錯同音詞、人名或口語，別把 AI 給出的每個字都當成標準答案。</p><p>如果已經有日文 SRT 字幕，想留著以後慢慢看，也可以用大和字幕的字幕檔翻譯功能產生中日雙語字幕，存在電腦裡。比起即時翻譯，這個方式更適合需要反覆觀看的學習素材。</p>",
+      "seoTitle": "日文影片中日雙語字幕｜即時字幕翻譯與聽力練習",
+      "seoDescription": "用大和字幕即時雙語字幕對照日文原文和中文譯文，適合訪談、生活影片等外語聽力練習，也能處理已有的 SRT 字幕。"
+    },
+    "ja": {
+      "title": "外国語のリスニング練習に、原文と翻訳字幕を同時に表示してみよう",
+      "excerpt": "語学学習では、音声だけか翻訳字幕だけかの二択にする必要はありません。YamatoSubならリアルタイム字幕で原文と訳文を並べて表示できます。",
+      "content": "<p>外国語を勉強していると、テキストの文章なら読めるのに、ネイティブ同士の会話はなかなか聞き取れないことがあります。翻訳字幕を出すとつい訳文ばかり読んでしまい、字幕を消すと話の内容が分からなくなる。どちらも少しもったいないですよね。</p><p>そこで試したいのが二言語字幕です。たとえば中国語の動画で「原来是这样啊。」と聞こえたら、原文と「そういうことだったんですね」という訳を見比べる、という使い方です。まず音を聞いて、原文で答え合わせをし、分からないときだけ訳文を見る。訳文ばかり読むよりも、元の言い回しに意識を向けやすくなります。</p><p>ただ、すべての動画に原文字幕が付いているわけではありません。日常のVlogや街頭インタビューで、ちょうどいい二言語字幕が見つかることはそう多くありません。</p><p><a href=\"https://www.yamatosub.com/live\">YamatoSubのリアルタイム字幕拡張機能</a>は、ウェブ動画の音声を認識して翻訳し、原文と訳文を同時に表示できます。中国語や英語のリスニングにも、拡張機能で選べる音声言語と翻訳先に合わせて使ってみてください。字幕の位置を動かせるので、動画にもともと表示されている文字を隠さずに済みます。</p><p>練習には、興味があって話し声がはっきりした動画を選ぶのがおすすめです。気になる表現が出てきたら一時停止して、何度か聞き直したり、知らない単語を調べたりしてみましょう。音声認識は同音異義語や人名、くだけた話し方を間違えることもあるので、AIの字幕をそのまま正解だと思わないことも大切です。</p><p>日本語または中国語のSRT字幕が手元にあるなら、YamatoSubの字幕ファイル翻訳で日中二言語の字幕を作り、パソコンに保存しておく方法もあります。何度も見返す教材なら、リアルタイム翻訳よりこちらのほうが使いやすいでしょう。</p>",
+      "seoTitle": "語学学習に使える二言語字幕｜動画のリアルタイム字幕翻訳",
+      "seoDescription": "YamatoSubで原文と翻訳字幕を同時に表示。インタビューや日常動画を使ったリスニング練習や、日中二言語のSRT字幕の活用方法を紹介します。"
+    },
+    "en": {
+      "title": "Learning Japanese? Try watching videos with two sets of subtitles",
+      "excerpt": "You don't have to choose between listening to the original audio and reading a translation. YamatoSub can display the original transcript and translated subtitles together.",
+      "content": "<p>If you&#39;re learning Japanese, you might be able to read every sentence in your textbook and still struggle to catch a few words when two native speakers are chatting. Turn on translated subtitles and you end up reading the translation the whole time. Turn them off and you&#39;re lost again.</p><p>Try using two sets of subtitles instead. Say someone in a video says 「そういうことだったんですね」, which means something like “Oh, so that&#39;s what it was.” Listen first, check the Japanese text to see if you heard it correctly, and look at the translation only when you&#39;re stuck. It&#39;s a good way to pay more attention to how people actually speak.</p><p>The problem is that not every Japanese creator adds Japanese captions, let alone bilingual ones. With everyday vlogs and street interviews, finding a ready-made bilingual subtitle track is often a matter of luck.</p><p>The <a href=\"https://www.yamatosub.com/live\">YamatoSub live subtitle extension</a> can help here. It recognizes Japanese dialogue as a web video plays and can display the original and translated text together. You can try the same approach with English-language videos or other supported spoken languages, choosing a translation language available in the extension. You can move the subtitle box so it doesn&#39;t cover captions already on the video.</p><p>For listening practice, pick something you&#39;re genuinely interested in where the speakers are reasonably clear. Pause and replay a phrase that catches your attention, then look up unfamiliar words. Speech recognition can get names, similar-sounding words, and casual expressions wrong, so don&#39;t treat every AI-generated line as the correct answer.</p><p>If you already have a Japanese SRT file and want to study with Japanese and Chinese subtitles, YamatoSub&#39;s file translation tool can create a bilingual file to keep on your computer. That&#39;s a better fit for study material you plan to revisit than translating it live every time.</p>",
+      "seoTitle": "Bilingual Subtitles for Japanese Listening Practice",
+      "seoDescription": "Use YamatoSub to compare original Japanese dialogue with translated subtitles while watching interviews or everyday videos. You can also work with existing Japanese-Chinese SRT files."
+    }
+  }
+}
