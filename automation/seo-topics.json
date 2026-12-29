@@ -1022,6 +1022,22 @@
     "usedAt": "2026-12-28",
     "articleSlug": "real-time-subtitles-beyond-youtube",
     "articleTitle": "除了 YouTube，其他网站的视频也能实时翻译吗？"
+  },
+  {
+    "topic": "通过网页实时双语字幕练习外语听力并对照原文和译文",
+    "intent": "教程",
+    "status": "pending",
+    "targetAudience": "使用外语访谈、生活记录或教学视频练听力的学习者",
+    "primaryNeed": "用实时原文与译文对照听力练习，区分实时字幕和可重复观看的字幕文件",
+    "articleType": "学习",
+    "contentFocus": "实时双语字幕听力练习",
+    "writingForm": "操作",
+    "verificationRequirement": "核对官方实时双语字幕显示、音频识别语言和字幕位置；不承诺识别准确率或学习效果，区别既有SRT合并及中文字幕切换教程。",
+    "productEntry": "/live",
+    "productStage": "current-needs-verification",
+    "publishedUrl": null,
+    "editorialTitle": "看日语视频练听力，可以把日文和中文字幕一起打开",
+    "editorialTrack": "产品使用"
   }
 ]
 
