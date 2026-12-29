@@ -1026,7 +1026,7 @@
   {
     "topic": "通过网页实时双语字幕练习外语听力并对照原文和译文",
     "intent": "教程",
-    "status": "pending",
+    "status": "used",
     "targetAudience": "使用外语访谈、生活记录或教学视频练听力的学习者",
     "primaryNeed": "用实时原文与译文对照听力练习，区分实时字幕和可重复观看的字幕文件",
     "articleType": "学习",
@@ -1037,7 +1037,10 @@
     "productStage": "current-needs-verification",
     "publishedUrl": null,
     "editorialTitle": "看日语视频练听力，可以把日文和中文字幕一起打开",
-    "editorialTrack": "产品使用"
+    "editorialTrack": "产品使用",
+    "usedAt": "2026-12-29",
+    "articleSlug": "bilingual-live-subtitles-language-learning",
+    "articleTitle": "看日语视频练听力，可以把日文和中文字幕一起打开"
   }
 ]
 
