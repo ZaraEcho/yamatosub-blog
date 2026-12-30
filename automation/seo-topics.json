@@ -1045,7 +1045,7 @@
   {
     "topic": "根据已有材料选择实时字幕、SRT翻译或音视频转字幕",
     "intent": "教程",
-    "status": "pending",
+    "status": "used",
     "targetAudience": "想翻译外国视频且不确定该选择实时插件、字幕文件翻译或语音识别的用户",
     "primaryNeed": "根据网页无字幕、本地已有SRT、本地无字幕三种输入选择对应产品功能",
     "articleType": "产品使用",
@@ -1056,7 +1056,10 @@
     "productStage": "current-needs-verification",
     "publishedUrl": null,
     "editorialTitle": "翻译外国视频，到底要不要先找字幕文件？",
-    "editorialTrack": "产品使用"
+    "editorialTrack": "产品使用",
+    "usedAt": "2026-12-30",
+    "articleSlug": "live-translation-vs-subtitle-files",
+    "articleTitle": "翻译外国视频，到底要不要先找字幕文件？"
   }
 ]
 

@@ -1,0 +1,39 @@
+{
+  "title": "翻译外国视频，到底要不要先找字幕文件？",
+  "excerpt": "有些视频适合直接实时翻译，有些则适合先生成或翻译 SRT 字幕。根据手里的视频和字幕文件来选，可以少做很多无用功。",
+  "content": "<p>网上搜“视频字幕翻译”，经常会搜到两种看起来差不多的工具。一种让你上传 SRT 文件，另一种让你在浏览器里直接播放视频。看介绍好像都能翻译外国视频，但实际用起来，差别还是挺大的。</p><p>假如你正在网页上看一段日本综艺，想知道里面的人在说什么，手里又没有字幕文件，那就不必先找 SRT 了。可以安装大和字幕的<a href=\"https://www.yamatosub.com/live\">实时字幕插件</a>，让它一边听视频的声音，一边显示中文字幕。只要当前网页的音频可以被识别，就能省去找字幕和下载视频的步骤。</p><p>但如果你电脑里已经有一部电影，还找到了一份时间轴对得上的日文 SRT，情况就不一样了。原来的字幕已经有人整理好了，没必要再让 AI 把整部电影听一遍。直接用<a href=\"https://www.yamatosub.com/translate\">字幕翻译工具</a>翻译文字就行，时间码还是原来的时间码。翻译好的文件可以留着，下次看电影也不用再花积分重新翻译。</p><p>还有一种比较常见的情况：视频已经在电脑上了，却什么字幕都没有。这时候可以用大和字幕的<a href=\"https://www.yamatosub.com/speech\">音视频转字幕</a>功能，先识别出原文，再根据需要翻译。最后拿到的是一份可以编辑、下载的 SRT 字幕，而不是只在网页上临时显示的文字。</p><p>实时翻译也有它的不足，比如有一定延迟，识别出来的内容可能不够准确。如果要给自己的视频做正式字幕，还是建议生成文件以后仔细校对一下。平时在网上看视频则不用这么讲究，能看懂大致意思就已经解决了很多问题。</p><p>所以不用纠结哪种工具更先进，先看看自己是想现在就看懂视频，还是想留下一份字幕文件。</p>",
+  "seoTitle": "外国视频字幕怎么翻译｜实时翻译、SRT 翻译与语音识别",
+  "seoDescription": "根据网页视频、本地视频和已有字幕文件三种情况，选择大和字幕实时插件、音视频转字幕或字幕文件翻译工具。",
+  "slug": "live-translation-vs-subtitle-files",
+  "category": "软件工具",
+  "tags": [
+    "大和字幕",
+    "实时字幕",
+    "SRT字幕翻译",
+    "音视频转字幕"
+  ],
+  "source": "codex-scheduled-task",
+  "translations": {
+    "zh-TW": {
+      "title": "翻譯外語影片，到底要不要先找字幕檔？",
+      "excerpt": "有些影片適合直接即時翻譯，有些則適合先產生或翻譯 SRT 字幕。看手邊有哪些檔案來選工具，可以省下不少工夫。",
+      "content": "<p>上網搜尋「影片字幕翻譯」，常會找到兩種看起來差不多的工具。一種要你上傳 SRT 檔，另一種讓你在瀏覽器直接播放影片。看介紹好像都能翻譯外語影片，但實際用起來，差別還滿大的。</p><p>假如你正在網頁上看一段日本綜藝，想知道裡面的人在講什麼，手上又沒有字幕檔，那就不用先找 SRT。可以裝大和字幕的<a href=\"https://www.yamatosub.com/live\">即時字幕擴充功能</a>，讓它一邊聽影片聲音，一邊顯示中文字幕。只要網頁音訊能被辨識，就能省下找字幕和下載影片的步驟。</p><p>但如果電腦裡已經有一部電影，也找到一份時間軸對得上的日文 SRT，情況就不一樣了。原本的字幕已經有人整理好，沒必要再讓 AI 把整部電影聽一遍。直接用<a href=\"https://www.yamatosub.com/translate\">字幕翻譯工具</a>翻譯文字就好，時間碼還是原本的時間碼。翻好的檔案可以留著，下次看電影不用再花點數重新翻譯。</p><p>還有一種常見的情況：影片已經在電腦裡，卻什麼字幕都沒有。這時可以用大和字幕的<a href=\"https://www.yamatosub.com/speech\">影音轉字幕</a>功能，先辨識原文，再依需要翻譯。最後拿到的是一份可以編輯、下載的 SRT 字幕，而不是只在網頁上暫時顯示的文字。</p><p>即時翻譯也有缺點，例如會有一點延遲，辨識內容不一定準確。如果要幫自己的影片做正式字幕，還是建議產生檔案後仔細校對。平常在網路上看影片就不用這麼講究，能看懂大概意思就已經解決很多問題。</p><p>所以不用糾結哪種工具比較厲害，先想想自己是要現在就看懂影片，還是想留下一份字幕檔。</p>",
+      "seoTitle": "外語影片字幕怎麼翻譯｜即時翻譯、SRT 翻譯與語音辨識",
+      "seoDescription": "依照網頁影片、電腦裡的影片和已有字幕檔三種情況，選擇大和字幕即時字幕、影音轉字幕或字幕檔翻譯工具。"
+    },
+    "ja": {
+      "title": "海外動画を翻訳するのに、字幕ファイルは必要？",
+      "excerpt": "その場で翻訳したほうがいい動画もあれば、SRT字幕を作成・翻訳したほうが便利な動画もあります。手元にあるファイルに合わせて選ぶと無駄がありません。",
+      "content": "<p>「動画 字幕翻訳」で検索すると、似たようなサービスがいくつも出てきます。SRTファイルをアップロードするタイプもあれば、ブラウザで動画を再生しながら使うタイプもあります。どちらも外国語の動画を理解するためのツールですが、使いどころはかなり違います。</p><p>たとえば海外のバラエティ番組をウェブで見ていて、話の内容を知りたいけれど字幕ファイルがない場合。わざわざSRTを探さなくても、<a href=\"https://www.yamatosub.com/live\">YamatoSubのリアルタイム字幕拡張機能</a>を試せます。再生中の音声を認識できれば、字幕を探したり動画を保存したりせずに、その場で翻訳字幕を表示できます。</p><p>一方、パソコンに保存した映画にぴったり合う日本語や中国語のSRTがあるなら、すでに字幕が整理されているわけですから、AIに映画を最初から聞き直させる必要はありません。<a href=\"https://www.yamatosub.com/translate\">字幕翻訳ツール</a>では、日本語と簡体字・繁体字中国語の相互翻訳ができ、元のタイムコードを保てます。翻訳済みのファイルを保存しておけば、次に見るときに翻訳し直してポイントを消費する必要もありません。</p><p>動画はパソコンにあるけれど、字幕はまったくない場合もあります。そのときは<a href=\"https://www.yamatosub.com/speech\">音声・動画から字幕を作成する機能</a>で、まず音声を文字起こしし、必要に応じて翻訳します。ウェブ上に一時的に表示する文字ではなく、編集やダウンロードができるSRTファイルが手に入ります。</p><p>リアルタイム翻訳には、少し遅れて表示されたり、認識を間違えたりすることもあります。自分の動画に正式な字幕を付けるなら、ファイルを作ってから丁寧に確認したほうが安心です。普段の動画視聴なら、大まかな意味が分かるだけでも十分なことがあります。</p><p>どのツールが一番高性能かよりも、今すぐ内容を知りたいのか、後から使える字幕を残したいのかで選ぶといいでしょう。</p>",
+      "seoTitle": "海外動画の字幕翻訳｜リアルタイム翻訳・SRT翻訳・文字起こしの違い",
+      "seoDescription": "ウェブ動画、保存済みの動画、既存の字幕ファイルに合わせて、YamatoSubのリアルタイム字幕、文字起こし、字幕翻訳を使い分ける方法。"
+    },
+    "en": {
+      "title": "Do you actually need a subtitle file to translate a video?",
+      "excerpt": "Some videos are easier to translate live, while others are better suited to creating or translating an SRT file. Choose based on what you already have and what you want to keep.",
+      "content": "<p>Search for “video subtitle translator” and you&#39;ll find tools that look pretty similar. One asks you to upload an SRT file. Another asks you to play a video in your browser. Both promise to help you understand a foreign-language video, but they&#39;re useful in quite different situations.</p><p>Say you&#39;re watching a Japanese variety show online and just want to know what the people are saying. You don&#39;t have a subtitle file. Instead of looking for an SRT, you can try the <a href=\"https://www.yamatosub.com/live\">YamatoSub live subtitle extension</a> and let it transcribe and translate the audio while you watch. As long as the extension can access the audio, there&#39;s no need to hunt for subtitles or download the video.</p><p>Now imagine you already have a movie on your computer and a Japanese SRT that matches it perfectly. Someone has done the hard work of timing the subtitles, so there&#39;s little point in asking AI to transcribe the entire movie again. If you want Chinese subtitles, the <a href=\"https://www.yamatosub.com/translate\">subtitle translation tool</a> can translate the Japanese text into Simplified or Traditional Chinese while keeping the existing timestamps. Save the translated file and you won&#39;t need to spend credits translating it again next time.</p><p>There&#39;s also a third situation: you have a video file but no subtitles at all. YamatoSub&#39;s <a href=\"https://www.yamatosub.com/speech\">audio and video transcription tool</a> can create a transcript with timestamps. You can translate it afterward using a tool that supports your language pair. What you get is an editable, downloadable SRT file, rather than text temporarily displayed in a browser.</p><p>Live translation does have drawbacks. It can lag behind the audio and get some of the dialogue wrong. If you&#39;re preparing subtitles for a video of your own, it&#39;s worth creating a file and checking it carefully. For casual viewing, understanding the general meaning may be enough.</p><p>Rather than worrying about which tool is more advanced, ask yourself whether you want to understand the video right now or keep a subtitle file for later.</p>",
+      "seoTitle": "Video Subtitle Translation: Live vs. SRT and Transcription",
+      "seoDescription": "Choose between YamatoSub's live subtitle extension, audio and video transcription, and subtitle file translation based on whether you have a web video, a saved video, or subtitles."
+    }
+  }
+}
