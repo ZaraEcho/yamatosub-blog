@@ -1041,6 +1041,22 @@
     "usedAt": "2026-12-29",
     "articleSlug": "bilingual-live-subtitles-language-learning",
     "articleTitle": "看日语视频练听力，可以把日文和中文字幕一起打开"
+  },
+  {
+    "topic": "根据已有材料选择实时字幕、SRT翻译或音视频转字幕",
+    "intent": "教程",
+    "status": "pending",
+    "targetAudience": "想翻译外国视频且不确定该选择实时插件、字幕文件翻译或语音识别的用户",
+    "primaryNeed": "根据网页无字幕、本地已有SRT、本地无字幕三种输入选择对应产品功能",
+    "articleType": "产品使用",
+    "contentFocus": "翻译工具路线选择",
+    "writingForm": "比较",
+    "verificationRequirement": "核对官网三个功能入口及实际材料适用范围，区分已有可读字幕的保存决策旧稿；不承诺识别准确率或全站适用。",
+    "productEntry": "/live",
+    "productStage": "current-needs-verification",
+    "publishedUrl": null,
+    "editorialTitle": "翻译外国视频，到底要不要先找字幕文件？",
+    "editorialTrack": "产品使用"
   }
 ]
 
