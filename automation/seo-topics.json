@@ -94,11 +94,14 @@
   {
     "topic": "MP4 视频怎么生成 SRT 字幕",
     "intent": "教程",
-    "status": "pending",
+    "status": "used",
     "articleType": "创作",
     "targetAudience": "处理日语视频与字幕的用户",
     "contentFocus": "文件处理",
-    "writingForm": "操作"
+    "writingForm": "操作",
+    "usedAt": "2026-12-31",
+    "articleSlug": "generate-srt-from-local-video",
+    "articleTitle": "电脑里的视频没有字幕，怎么用 AI 生成 SRT？"
   },
   {
     "topic": "MKV 视频如何生成日文字幕",
