@@ -1,0 +1,39 @@
+{
+  "title": "电脑里的视频没有字幕，怎么用 AI 生成 SRT？",
+  "excerpt": "本地视频没有字幕，可以用 AI 识别对白，生成带时间轴的 SRT 文件。日语视频还可以继续翻译成中文字幕。",
+  "content": "<p>电脑里存了一个外语视频，找不到配套字幕，光靠播放器也没办法把里面的对白变成中文。以前做这种字幕，要一边听一边打字，还得记下每句话是从第几秒开始的。哪怕视频只有十几分钟，手动做起来也不轻松。</p><p>现在可以先让 AI 帮忙把这份字幕做出来。这里说的字幕不是直接印在视频画面上的文字，而是一份单独的 SRT 文件。以后想换成中文、改几个错字，或者干脆关掉字幕，都不用重新处理视频。</p><h2>视频转 SRT 字幕的操作方法</h2><p>打开<a href=\"https://www.yamatosub.com/speech\">大和字幕音视频转字幕</a>，登录后选择电脑里的文件。MP4、MOV、MKV、WebM 视频以及 MP3、WAV 等常见音频都可以按页面支持的格式上传。选择视频时，工具会先在浏览器里提取音频，再将音频交给识别服务，不必上传整个视频画面。</p><p>接下来选好对白语言。比如手里是一部日本电影或者日本成人视频，可以先选择日语，让系统生成日文字幕。确认预计消耗的积分以后提交任务，长视频可以放在后台慢慢识别，不需要一直盯着进度条。识别结束后，从任务记录下载 SRT 文件即可。</p><p>如果想要中文字幕，拿到日文 SRT 之后再去翻译。原文最好先简单检查一下，尤其是人名、数字和听不清的几段对白，因为原文听错了，后面的翻译也容易跟着错。</p><h2>先拿短视频试一下</h2><p>语音识别是按音频时长计费的，字幕翻译则是另一项服务，具体费用和免费试用资格可以在网站提交页面查看。如果手里有一个两小时的视频，不妨先找个几分钟的片段试试，看看声音是否足够清楚、识别效果能不能接受，再决定要不要处理整部视频。</p><p>最后下载好的字幕可以用支持外挂字幕的播放器打开，也可以在大和字幕的在线编辑器里继续修改。请只处理自己有权使用的音视频。</p>",
+  "seoTitle": "本地视频怎么生成 SRT 字幕｜AI 音视频转字幕",
+  "seoDescription": "使用大和字幕将 MP4、MKV、MP3 等音视频转换成 SRT 字幕，介绍后台识别、原文校对和日语字幕翻译。",
+  "slug": "generate-srt-from-local-video",
+  "category": "软件工具",
+  "tags": [
+    "大和字幕",
+    "音视频转字幕",
+    "SRT",
+    "语音识别"
+  ],
+  "source": "codex-scheduled-task",
+  "translations": {
+    "zh-TW": {
+      "title": "電腦裡的影片沒有字幕，怎麼用 AI 產生 SRT？",
+      "excerpt": "電腦裡的影片沒有字幕，可以用 AI 辨識對白，產生帶時間軸的 SRT 檔。日語影片還能繼續翻成中文字幕。",
+      "content": "<p>電腦裡存了一部外語影片，找不到配套字幕，光靠播放器也沒辦法把對白變成中文。以前做這種字幕，要一邊聽一邊打字，還得記下每句話從第幾秒開始。就算影片只有十幾分鐘，手動做起來也不輕鬆。</p><p>現在可以先讓 AI 幫忙做出這份字幕。這裡說的不是直接印在影片畫面上的文字，而是一份獨立的 SRT 檔。以後想換成中文、改幾個錯字，或乾脆關掉字幕，都不用重新處理影片。</p><h2>影片轉 SRT 字幕怎麼操作？</h2><p>打開<a href=\"https://www.yamatosub.com/speech\">大和字幕影音轉字幕</a>，登入後選擇電腦裡的檔案。MP4、MOV、MKV、WebM 影片及 MP3、WAV 等常見音訊，都可以依照頁面支援的格式上傳。選擇影片時，工具會先在瀏覽器擷取音訊，再交給辨識服務，不用上傳整部影片的畫面。</p><p>接著選好對白語言。比如手上是一部日本電影或日本成人影片，可以先選日語，讓系統產生日文字幕。確認預計消耗的點數後送出，長影片可以放在背景慢慢辨識，不必一直盯著進度條。辨識完成後，從任務紀錄下載 SRT 檔即可。</p><p>想要中文字幕的話，拿到日文 SRT 後再去翻譯。原文最好先簡單檢查一下，尤其是人名、數字和聽不清楚的幾段對白，因為原文辨識錯了，後面的翻譯也容易跟著錯。</p><h2>先拿短影片試試看</h2><p>語音辨識依音訊長度計費，字幕翻譯則是另一項服務，實際費用和免費試用資格可以在網站送出任務的頁面查看。手上如果有一部兩小時的影片，不妨先找個幾分鐘的片段試試，看看聲音夠不夠清楚、辨識效果能不能接受，再決定要不要處理整部影片。</p><p>下載好的字幕可以用支援外掛字幕的播放器開啟，也能在大和字幕的線上編輯器繼續修改。請只處理自己有權使用的影音內容。</p>",
+      "seoTitle": "本機影片怎麼產生 SRT 字幕｜AI 影音轉字幕",
+      "seoDescription": "使用大和字幕將 MP4、MKV、MP3 等影音轉成 SRT 字幕，介紹背景辨識、原文校對及日文字幕翻譯。"
+    },
+    "ja": {
+      "title": "パソコンの動画に字幕がない。AIでSRTファイルを作るには？",
+      "excerpt": "保存済みの動画の音声をAIで認識し、タイムコード付きのSRT字幕を作れます。日本語の字幕は中国語にも翻訳できます。",
+      "content": "<p>パソコンに保存してある外国語の動画に字幕がなく、内容がよく分からない。自分で字幕を作るとなると、音声を聞きながら文字を入力し、一つひとつのセリフが何秒から始まるかも記録しなければなりません。10分程度の動画でも、手作業では意外と時間がかかります。</p><p>今ならAIに字幕の下書きを作ってもらうことができます。ここでいう字幕は動画に直接焼き付ける文字ではなく、独立したSRTファイルです。後から誤字を直したり、別の言語に翻訳したり、字幕を非表示にしたりしても、動画自体を作り直す必要はありません。</p><h2>動画からSRT字幕を作る手順</h2><p><a href=\"https://www.yamatosub.com/speech\">YamatoSubの音声・動画から字幕を作成するページ</a>を開き、ログインしてファイルを選びます。MP4、MOV、MKV、WebMの動画や、MP3、WAVなどの音声は、ページに記載された対応形式に従って利用できます。動画を選ぶとブラウザで音声を抽出し、その音声を認識サービスに送るので、映像全体をアップロードする必要はありません。</p><p>次に音声の言語を選びます。たとえば日本映画や日本の成人向け動画から字幕を作るなら、日本語を選択します。消費予定のポイントを確認して処理を開始すれば、長い動画はバックグラウンドで認識できるため、ずっと進捗画面を見ている必要はありません。処理が終わったら履歴からSRTをダウンロードできます。</p><p>中国語字幕が欲しい場合は、日本語のSRTを作成した後に翻訳します。人名や数字、聞き取りにくい部分は先に確認しておくといいでしょう。文字起こしの間違いは翻訳にも影響するからです。</p><h2>まずは短い動画で試す</h2><p>音声認識は音声の長さに応じて課金され、字幕翻訳は別のサービスです。実際の料金や無料お試しの対象かどうかは、送信前の画面で確認してください。2時間の動画を処理したいなら、まず数分の短い素材で音質や認識精度を確かめてから、全編を処理するか決めるのも手です。</p><p>完成した字幕は外部字幕に対応するプレーヤーで使えますし、YamatoSubのオンライン字幕エディターで修正することもできます。利用する権利のある音声・動画だけを処理してください。</p>",
+      "seoTitle": "動画からSRT字幕を作成する方法｜AI文字起こし",
+      "seoDescription": "MP4、MKV、MP3などの音声・動画からYamatoSubでSRT字幕を作成。バックグラウンド処理、原文の確認、日中字幕翻訳も紹介します。"
+    },
+    "en": {
+      "title": "How to generate an SRT file from a video on your computer using AI",
+      "excerpt": "No subtitles for a saved video? Use AI speech recognition to generate an SRT file with timestamps. Japanese subtitles can then be translated into Chinese if needed.",
+      "content": "<p>You&#39;ve got a foreign-language video on your computer but can&#39;t find matching subtitles. Making them yourself means listening, typing, and noting the start time of every line. Even a ten-minute clip can take a surprising amount of work.</p><p>AI can now do the first pass for you. We&#39;re talking about a separate SRT file here, not subtitles permanently burned into the video. You can correct typos, translate the text, or turn the subtitles off without having to reprocess the video itself.</p><h2>Turning a video into an SRT file</h2><p>Open <a href=\"https://www.yamatosub.com/speech\">YamatoSub&#39;s audio and video transcription tool</a>, sign in, and select a file from your computer. Common video formats such as MP4, MOV, MKV, and WebM, as well as audio formats such as MP3 and WAV, can be used according to the supported formats listed on the page. When you select a video, the tool extracts its audio in the browser and sends that audio to the recognition service, rather than uploading the entire video.</p><p>Next, choose the spoken language. For a Japanese film or Japanese adult video, for example, select Japanese to generate Japanese subtitles. Check the estimated credit cost and submit the job. Long videos can be processed in the background, so you don&#39;t have to sit and watch the progress bar. When it&#39;s done, download the SRT from your task history.</p><p>If you want Chinese subtitles, you can translate the Japanese SRT afterward. It&#39;s worth checking the original transcript first, particularly names, numbers, and any muffled dialogue. Mistakes in the transcript can carry over into the translation. For other target languages, use a translation tool that supports the language pair you need.</p><h2>Test a short clip before processing a long video</h2><p>Speech recognition is billed according to audio duration, while subtitle translation is a separate service. Check the submission page for current pricing and trial eligibility. If your video is two hours long, try a clip of a few minutes first to see whether the audio is clear enough and the transcription is good enough for your needs.</p><p>You can use the finished SRT in a media player that supports external subtitles, or edit it further in YamatoSub&#39;s online subtitle editor. Only process audio and video that you have the right to use.</p>",
+      "seoTitle": "Generate SRT Subtitles from Local Videos | AI Transcription",
+      "seoDescription": "Turn MP4, MKV, MP3, and other supported media into SRT subtitles with YamatoSub. Learn about background transcription, proofreading, and Japanese-Chinese translation."
+    }
+  }
+}
